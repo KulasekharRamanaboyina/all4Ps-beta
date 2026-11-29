@@ -71,18 +71,18 @@ synergy: {
   "brand consistency":
     "/services/brand-strategy",
 },
-xpstays: {
+// xpstays: {
 
 
-  "targeted paid campaigns":
-    "/services/campaign-execution",
+//   "targeted paid campaigns":
+//     "/services/campaign-execution",
 
-  "maximize returns":
-    "/services/demand-generation",
+//   "maximize returns":
+//     "/services/demand-generation",
 
-  "return on ad spend":
-    "/services/analytics-reporting",
-},
+//   "return on ad spend":
+//     "/services/analytics-reporting",
+// },
 panchayath: {
   "digital strategy": "/services/campaign-execution",
   "app downloads and engagement": "/services/demand-generation",
