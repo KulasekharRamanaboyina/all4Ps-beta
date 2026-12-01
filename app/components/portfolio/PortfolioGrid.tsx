@@ -17,6 +17,7 @@ export default function PortfolioGrid() {
     "Content Marketing",
     "SEO & SEM",
     "Performance Marketing",
+    "Lead Generation",
   ];
 
   // We filter items based on activeCategory

@@ -997,6 +997,66 @@ The focus was on defining market positioning, identifying target customer segmen
 
     imageUrl: "/images/portfolio/panchayath-hero.webp",
   },
+
+ 
+{
+  id: "fixbugs",
+  client: "FIXBUGS",
+  description:
+    "FixBugs is an AI debugging agent that helps engineering teams investigate production alerts and bugs, identify root causes, reproduce issues, and validate fixes.",
+  industry: "B2B SaaS / AI",
+  title:
+    "Reaching the Right Engineering Buyers Through Targeted B2B Outreach",
+  performanceMetrics: [
+    { value: "1,178", label: "Leads Added" },
+    { value: "942", label: "Connection Requests Sent" },
+    { value: "213", label: "New Connections" },
+    { value: "75", label: "Replies Received" },
+    { value: "22.61%", label: "Connection Acceptance Rate" },
+    { value: "24.75%", label: "Message Reply Rate" },
+    { value: "303", label: "Messages Sent" },
+  ],
+  pillars: [
+    {
+      title: "Account Research & Targeting",
+      points: [
+        "Identified relevant technology companies and target accounts.",
+        "Organized prospect research around potential product-fit opportunities.",
+      ],
+    },
+    {
+      title: "Contact Research & Prospect Sourcing",
+      points: [
+        "Researched relevant contacts across engineering and leadership roles.",
+        "Built an organized prospect database for outreach.",
+      ],
+    },
+    {
+      title: "LinkedIn Outreach Campaigns",
+      points: [
+        "Executed LinkedIn connection requests and messaging sequences.",
+        "Introduced FixBugs to relevant technology prospects.",
+      ],
+    },
+    {
+      title: "Campaign Tracking & Follow-Up",
+      points: [
+        "Tracked connection requests, new connections, messages, and replies.",
+        "Monitored campaign activity and prospect engagement.",
+      ],
+    },
+  ],
+  challenge:
+    "FixBugs needed a structured way to identify relevant technology companies, reach technical decision-makers, and introduce its AI-powered debugging solution to potential users. The focus was on building a targeted and measurable prospecting process rather than simply increasing outreach volume.",
+  challengeImage: "/images/portfolio/fixbugs-logo.png",
+  result: "75 Replies Received",
+  imageUrl: "/images/portfolio/fixbugs-logo.jpeg",
+  category: "Lead Generation",
+  systemicResult:
+    "Through account research, contact sourcing, LinkedIn outreach, and campaign tracking, all4Ps helped FixBugs establish a structured prospecting process and measurable early-stage engagement.",
+},
+
+
 ];
 /* ================= JOBS ================= */
 
