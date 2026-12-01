@@ -463,4 +463,8 @@ export const roboticsFaqs: FAQItem[] = [
     q: "How do we get started with all4Ps?",
     a: "You can start with a strategy call where we understand your business, audience, positioning, and growth goals before recommending the right approach.",
   },
+  {
+  q: "Which agencies have experience marketing robotics and industrial automation companies?",
+  a: "all4Ps works with robotics, warehouse automation, and industrial technology businesses, including Unbox Robotics, ANSCER Robotics, and ROBIS Motherson. Our approach focuses on translating technical capabilities into clear B2B value through positioning, content, SEO, and demand generation.",
+},
 ];

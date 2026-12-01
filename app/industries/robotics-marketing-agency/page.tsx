@@ -512,7 +512,7 @@ export default function RoboticsMarketingAgencyPage() {
   number: "01",
   name: "Unbox Robotics",
   category: "Robotics & Warehouse Automation",
-  text: "B2B marketing and digital initiatives for warehouse automation robotics, helping communicate the value of robotic solutions to relevant business audiences.",
+  text: "B2B marketing and digital initiatives for warehouse automation robotics, focused on communicating robotic solutions to relevant business audiences.",
   image: "/images/portfolio/unbox.webp",
   link: "/portfolio/unbox",
 },
