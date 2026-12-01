@@ -1012,6 +1012,7 @@ The focus was on defining market positioning, identifying target customer segmen
     { value: "942", label: "Connection Requests Sent" },
     { value: "213", label: "New Connections" },
     { value: "75", label: "Replies Received" },
+    { value: "4", label: "Demos Scheduled" },
     { value: "22.61%", label: "Connection Acceptance Rate" },
     { value: "24.75%", label: "Message Reply Rate" },
     { value: "303", label: "Messages Sent" },
@@ -1049,7 +1050,7 @@ The focus was on defining market positioning, identifying target customer segmen
   challenge:
     "FixBugs needed a structured way to identify relevant technology companies, reach technical decision-makers, and introduce its AI-powered debugging solution to potential users. The focus was on building a targeted and measurable prospecting process rather than simply increasing outreach volume.",
   challengeImage: "/images/portfolio/fixbugs-logo.png",
-  result: "75 Replies Received",
+  result: "4 Demos Scheduled",
   imageUrl: "/images/portfolio/fixbugs-logo.jpeg",
   category: "Lead Generation",
   systemicResult:
