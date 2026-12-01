@@ -11,7 +11,7 @@ const SERVICE_CATEGORIES = [
   },
   {
     title: "Generate Demand",
-    subtitle: "Create predictable demand and a strong pipeline of high-quality opportunities.",
+    subtitle: "Build structured demand generation programmes that attract relevant B2B prospects and support pipeline growth.",
     serviceIds: ["demand-generation", "abm", "campaign-execution", "marketing-automation"]
   },
   {

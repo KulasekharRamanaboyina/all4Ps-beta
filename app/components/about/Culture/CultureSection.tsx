@@ -12,7 +12,7 @@ const culture = [
   {
     icon: BarChart3,
     title: "Measure What Matters",
-    desc: "We focus on pipeline, revenue, and measurable business outcomes- not vanity metrics.",
+    desc: "We align marketing activities with agreed business objectives, track relevant KPIs and use performance insights to guide continuous improvement.",
   },
   {
     icon: Rocket,

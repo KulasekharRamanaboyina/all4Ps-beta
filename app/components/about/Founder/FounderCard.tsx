@@ -106,11 +106,14 @@ export default function FounderCard() {
                 Our Mission
               </p>
             </div>
-            <p className="text-gray-300 text-sm leading-relaxed mb-8">
-              Turn Expertise into Pipeline & Revenue Transforming complex
-              products into compelling market opportunities through strategy-led
-              execution.
-            </p>
+           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white leading-tight mb-6">
+  Turn Expertise into Pipeline & Revenue
+</h2>
+
+<p className="text-sm sm:text-base md:text-lg text-gray-300 leading-relaxed mb-8">
+  We transform complex products into compelling market opportunities
+  through strategy-led marketing and execution.
+</p>
 
             <motion.div
               whileHover={{ scale: 1.02 }}

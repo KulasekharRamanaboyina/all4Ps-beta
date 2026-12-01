@@ -6,7 +6,7 @@ export interface FAQItem {
 export const homeFaqs: FAQItem[] = [
   {
     q: "What is all4Ps?",
-    a: "all4Ps is a strategy-led B2B growth partner that helps technology companies build stronger brands, generate qualified demand, and create predictable pipeline growth. We combine brand strategy, demand generation, content marketing, SEO, website services, and marketing automation to deliver measurable business outcomes.",
+    a: "all4Ps is a strategy-led B2B growth marketing partner helping technology, robotics and industrial businesses strengthen their brand positioning, build market authority and generate qualified demand. We combine strategic planning with integrated marketing execution to support business growth.",
   },
   {
     q: "Which businesses does all4Ps work with?",
@@ -44,11 +44,11 @@ export const aboutFaqs: FAQItem[] = [
   },
   {
     q: "What makes all4Ps a long term growth partner?",
-    a: "Yes. We can work alongside in-house teams, founders, and sales teams to bring strategic direction, specialized expertise, or execution support where it is needed most.",
+    a: "We combine strategic direction, specialised B2B marketing expertise and ongoing optimisation to support our clients' evolving business goals.",
   },
   {
     q: "How can we start working with all4Ps?",
-    a: "We work as an extension of your team, combining strategic thinking with hands on execution. Our focus is on building scalable marketing systems that support sustainable business growth.",
+    a: "Start with a discovery conversation to discuss your business, target audience and marketing challenges. Based on your requirements, we develop a tailored strategy, scope and execution roadmap.",
   },
 ];
 

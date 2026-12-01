@@ -58,7 +58,7 @@ export default function HeroSection({ scrollYProgress }: HeroSectionProps) {
             className="text-3xl sm:text-4xl md:text-6xl lg:text-[72px] font-extrabold leading-[1.1] text-white tracking-tight mb-5 md:mb-8 font-display"
           >
             Strategy That Drives <br />
-            Into{" "}
+            
             <span className="bg-gradient-to-r from-brand-purple to-fuchsia-400 bg-clip-text text-transparent">
               Sustainable Growth.
             </span>

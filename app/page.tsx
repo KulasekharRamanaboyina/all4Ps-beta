@@ -110,9 +110,7 @@ export default function Page() {
           produce measurable revenue growth.
         </p> */}
               <p className="mt-3 max-w-lg text-sm sm:text-sm md:text-base leading-6 md:leading-7 text-gray-300">
-                We help B2B technology companies build authority, generate
-                demand, and accelerate growth by turning expertise into market
-                leadership and measurable business results.
+               We help established B2B companies in robotics, industrial automation and technology strengthen their market positioning, generate qualified demand and support sustainable business growth through strategic marketing.
               </p>
 
               {/* CTA Buttons */}

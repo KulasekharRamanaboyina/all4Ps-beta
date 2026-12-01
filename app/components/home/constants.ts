@@ -33,6 +33,6 @@ export const APPROACH_STEPS = [
     icon: TrendingUp,
     title: " Optimize for Results",
     description:
-      "Continuously improve performance using data, insights, and measurable outcomes",
+      "Track KPIs and optimise campaigns using data and insights",
   },
 ];
