@@ -58,7 +58,7 @@ export async function generateMetadata({
 if (id === "kloudlite") {
   const title = "Kloudlite Case Study: B2B SaaS Marketing | all4Ps";
   const description =
-    "See how all4Ps supported Kloudlite Labs with B2B SaaS positioning, website development, SEO, content marketing and developer community growth.";
+    "Explore how all4Ps supported Kloudlite Labs with B2B SaaS marketing, brand positioning, SEO, website optimization, and developer community growth.";
 
   return {
     title,

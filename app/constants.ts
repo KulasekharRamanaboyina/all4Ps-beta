@@ -747,7 +747,7 @@ The focus was on defining market positioning, identifying target customer segmen
       "Kloudlite Labs needed to build a strong and credible brand presence while adopting an integrated marketing approach to support early-stage growth.",
     challengeImage: "/images/portfolio/kloudlite.webp",
     industry: "B2B SaaS platform",
-    title: "Discover how all4Ps supported Kloudlite Labs with brand positioning, website development, SEO, content marketing and developer community growth.",
+    title: "Discover how all4Ps helped Kloudlite Labs build its B2B SaaS brand, improve search visibility, and grow a 250+ member developer community through integrated marketing.",
     result: "Converted high-value leads",
     category: "End to End Marketing",
     performanceMetrics: [
