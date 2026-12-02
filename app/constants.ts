@@ -34,7 +34,7 @@ export const SERVICES: Service[] = [
     fullDescription:
       "Develop a strategic brand foundation that positions your business for sustainable growth.",
     intro:
-      "Help B2B technology, robotics and automation companies reach high-value accounts through targeted ABM campaigns, personalized engagement, and strategic account activation.",
+      "We help B2B technology, robotics and industrial businesses define a clear brand position, communicate their distinct value and build a consistent foundation for market growth.",
     titleCTA: { label: "Define Brand Strategy", link: "/contact" },
     features: [
       "Brand Positioning Strategy",
@@ -66,7 +66,7 @@ export const SERVICES: Service[] = [
     fullDescription:
       "Craft clear messaging that helps B2B buyers understand, trust, and choose your brand.",
     intro:
-      "Craft clear messaging that helps B2B buyers understand your value, trust your brand, and make confident purchasing decisions",
+      "We help B2B technology, robotics and industrial businesses define a distinct market position and explain complex solutions in language that resonates with technical, operational and commercial decision-makers",
     titleCTA: { label: "Clarify Positioning", link: "/contact" },
     features: [
       "Messaging Framework",

@@ -139,9 +139,9 @@ const FEATURE_DESCRIPTIONS: Record<string, string> = {
 
 const DETAILED_OVERVIEWS: Record<string, string> = {
   "brand-strategy":
-    "Our brand strategy process uncovers your unique value, aligns your messaging with customer needs, and creates a clear market position that helps your business scale with confidence.",
+    "We assess your business, market, competitors and audience to clarify what makes your brand different. The work translates those insights into a clear brand position, core value proposition and strategic direction for consistent communication across key customer touchpoints.",
   "positioning-messaging":
-    "We help B2B technology companies transform complex ideas into compelling messaging through value proposition development, audience insights, and positioning. The result is consistent communication that builds trust and supports every stage of the buyer journey.",
+    "We translate your positioning into a practical messaging system: a clear value proposition, core messaging pillars, brand voice and audience-specific messages for your website, campaigns, sales materials and key buyer touchpoints.",
   "thought-leadership":
     "We create executive narratives, technical content, and industry visibility strategies that showcase your expertise. The result is stronger market authority, greater audience engagement, and increased trust among B2B decision-makers.",
   "content-marketing":

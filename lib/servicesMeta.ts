@@ -1,7 +1,7 @@
 export const servicesMeta = {
   "brand-strategy": {
     title:
-      "B2B Brand Strategy Agency | Build Brands That Drive Growth | all4Ps",
+      "B2B Brand Strategy for Technology & Robotics Companies | all4Ps",
     description:
       "Build a stronger B2B brand with strategic positioning, market research, and messaging that differentiates your business and drives sustainable growth.",
     canonical: "https://www.all4ps.co/services/brand-strategy",
@@ -9,7 +9,7 @@ export const servicesMeta = {
   },
 
   "positioning-messaging": {
-    title: "B2B Positioning & Messaging Services | Build Buyer Trust | all4Ps",
+    title: "B2B Positioning & Messaging for Technology Companies | all4Ps",
     description:
       "Build clear B2B positioning and messaging that communicates your value, builds buyer trust, and helps technology companies make confident buying decisions.",
     canonical: "https://www.all4ps.co/services/positioning-messaging",
