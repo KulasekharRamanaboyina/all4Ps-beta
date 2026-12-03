@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description:
     "Read the all4Ps Terms and Conditions governing website usage, professional services, intellectual property, payments, and other terms.",
   alternates: {
-    canonical: "https://www.all4ps.co/terms-conditions",
+    canonical: "https://www.all4ps.co/terms-and-conditions",
   },
 };
 
