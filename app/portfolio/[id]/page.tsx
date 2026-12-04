@@ -25,7 +25,7 @@ export async function generateMetadata({
     return {
       title: "ROBIS Motherson Case Study: Robotics GTM Strategy | all4Ps",
      description:
- "Explore how all4Ps supported ROBIS Motherson with robotics GTM planning, product positioning, brand architecture and launch readiness.",
+ "Explore how all4Ps built ROBIS Motherson’s robotics GTM strategy through brand architecture, product positioning, ICP definition, and product launch planning.",
       alternates: {
         canonical: `https://www.all4ps.co/portfolio/${id}`,
       },

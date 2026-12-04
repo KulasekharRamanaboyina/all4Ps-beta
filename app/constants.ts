@@ -540,7 +540,7 @@ The focus was on defining market positioning, identifying target customer segmen
   "ANSCER Robotics needed a clear market narrative to strengthen its brand presence across India and the United States. The company also aimed to generate qualified leads from relevant industries, reach key decision-makers, and align marketing activities with sales priorities to support pipeline growth.",
     challengeImage: "/images/portfolio/anscer.webp",
     industry: "Robotics",
-    title: "Our work elevated their market credibility.",
+    title: "How ANSCER Robotics Strengthened Its Market Credibility",
     result: "Supported $1M lead conversion",
     category: "End to End Marketing",
     performanceMetrics: [
