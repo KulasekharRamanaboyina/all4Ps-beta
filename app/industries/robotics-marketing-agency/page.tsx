@@ -307,7 +307,7 @@ export default function RoboticsMarketingAgencyPage() {
             {[
               {
                 title: "Complex Products",
-                text: "Translate technical capabilities into messaging that business decision-makers can understand.",
+                text: "Translate complex robotics capabilities, such as robotic sorting, machine tending and automated assembly, into clear business value that buyers can understand.",
               },
 
               {
@@ -317,12 +317,12 @@ export default function RoboticsMarketingAgencyPage() {
 
               {
                 title: "Multiple Stakeholders",
-                text: "Create messaging that speaks to business, technical and operational decision-makers.",
+                text: "Build messaging for engineering, operations, procurement and business leaders involved in evaluating robotics and automation solutions.",
               },
 
               {
                 title: "Limited Market Visibility",
-                text: "Build authority through content, SEO, thought leadership and industry-focused campaigns.",
+                text: "Improve visibility for robotics and automation solutions through industry-specific SEO, technical content and campaigns targeting relevant B2B buyers.",
               },
 
               {
@@ -393,43 +393,43 @@ export default function RoboticsMarketingAgencyPage() {
     {
       title: "GTM Strategy",
       description:
-        "Identify priority industries, target accounts, buying committees and market-entry opportunities.",
+        "Identify priority markets across warehouse automation, manufacturing and industrial robotics, along with target accounts and the buying teams involved in purchase decisions.",
       href: "/services/gtm-execution",
     },
     {
       title: "Demand Generation",
       description:
-        "Build campaigns that attract relevant buyers and support qualified B2B opportunities.",
+        "Create targeted campaigns that reach robotics and automation buyers, generate relevant enquiries and support progression from initial interest to sales opportunities.",
       href: "/services/demand-generation",
     },
     {
       title: "Account-Based Marketing",
       description:
-        "Align marketing outreach with priority accounts and the stakeholders involved in buying decisions.",
+        "Build targeted campaigns for priority robotics and automation accounts, engaging engineering, operations and business stakeholders with relevant messaging.",
       href: "/services/abm",
     },
     {
       title: "Content Marketing",
       description:
-        "Explain complex technology through application-focused content and buyer education.",
+        "Create technical explainers, product demonstrations, industry-specific use cases and case studies that help robotics buyers understand complex solutions.",
       href: "/services/content-marketing",
     },
     {
       title: "SEO & Search Visibility",
       description:
-        "Help robotics buyers discover your solutions through relevant search content and industry-specific pages.",
+        "Improve search visibility for robotics and automation solutions through industry-specific landing pages, technical SEO and content targeting relevant buyer searches.",
       href: "/services/seo-visibility",
     },
     {
       title: "Website Optimisation",
       description:
-        "Improve messaging, navigation and enquiry paths to help visitors understand your offering.",
+        "Optimise robotics websites with clear solution messaging, application-specific pages and enquiry journeys that help technical and commercial buyers evaluate your offerings.",
       href: "/services/website-optimisation",
     },
     {
       title: "Marketing Automation",
       description:
-        "Support consistent lead follow-up and campaign workflows across the buying journey.",
+        "Automate lead follow-ups, nurture sequences and campaign workflows to keep robotics and industrial automation prospects engaged throughout longer B2B sales cycles.",
       href: "/services/marketing-automation",
     },
   ].map((service) => (
