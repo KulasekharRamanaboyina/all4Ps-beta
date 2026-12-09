@@ -16,7 +16,7 @@ interface ServicesHeroProps {
 export default function ServicesHero({
   title = "Services",
   heroHighlight = "",
-  description = "Strategy-led B2B growth services designed to turn clarity into pipeline, revenue, and long-term scale.",
+  description = "We help B2B technology companies build stronger brands, generate qualified demand, and turn marketing intomeasurable business growth through strategy-led execution.",
   badges = [
     "Clear Positioning",
     "Demand Generation",
@@ -231,12 +231,14 @@ export default function ServicesHero({
             className="text-4xl md:text-6xl lg:text-[72px] font-extrabold leading-[1.1] text-white tracking-tight mb-5 max-w-4xl font-display"
           >
             {isMainServicesPage ? (
-              <>
-                The Strongest Brands Aren&apos;t Louder. <br />
-                <span className="bg-gradient-to-r from-brand-purple to-fuchsia-400 bg-clip-text text-transparent">
-                  They&apos;re Clearer.
-                </span>
-              </>
+               <>
+    B2B Growth Marketing Services
+    <br />
+    <span className="bg-gradient-to-r from-brand-purple to-fuchsia-400 bg-clip-text text-transparent">
+      That Turn Strategy Into Pipeline
+    </span>
+  </>
+           
             ) : (
               <>
                 {title}{" "}

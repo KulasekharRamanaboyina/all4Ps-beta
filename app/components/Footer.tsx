@@ -144,7 +144,7 @@ const Footer: React.FC = () => {
         </div>
 
         {/* ================= SEO Crawl-safe Links ================= */}
-        <div style={{ display: "none" }}>
+        {/* <div style={{ display: "none" }}>
           <a href="/">Home</a>
           <a href="/about">About</a>
           <a href="/portfolio">Portfolio</a>
@@ -165,7 +165,7 @@ const Footer: React.FC = () => {
           <a href="/services/website-optimisation">Website Optimisation</a>
           <a href="/services/analytics-reporting">Analytics & Reporting</a>
           <a href="/services/gtm-execution">GTM Execution</a>
-        </div>
+        </div> */}
 
         {/* ================= NoScript ================= */}
         <noscript>

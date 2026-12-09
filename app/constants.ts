@@ -30,7 +30,7 @@ export const SERVICES: Service[] = [
     title: "Brand Strategy",
     heroHighlight: "That Drives Business Growth.",
     shortDescription:
-      "Build a strong B2B marketing strategy that differentiates your brand and drives growth.",
+      "Build a distinctive B2B brand strategy that defines your market position, strengthens differentiation, and aligns marketing with business goals.",
     fullDescription:
       "Develop a strategic brand foundation that positions your business for sustainable growth.",
     intro:
@@ -62,7 +62,7 @@ export const SERVICES: Service[] = [
     title: "Positioning & Messaging",
     heroHighlight: "That Builds Buyer Trust.",
     shortDescription:
-      "Simplify complex products with messaging that connects, differentiates, and converts.",
+      "Clarify your value proposition and turn complex B2B offerings into messaging that resonates with business and technical decision-makers.",
     fullDescription:
       "Craft clear messaging that helps B2B buyers understand, trust, and choose your brand.",
     intro:
@@ -94,7 +94,7 @@ export const SERVICES: Service[] = [
     title: "Thought Leadership",
     heroHighlight: "That Builds Industry Trust.",
     shortDescription:
-      "Establish industry authority through strategic content and executive insights.",
+      "Build industry authority with executive insights, expert perspectives, and technical content that earns trust with B2B buyers.",
     fullDescription:
       "Establish industry authority through strategic content and executive insights that build lasting credibility.",
     intro:
@@ -127,7 +127,7 @@ export const SERVICES: Service[] = [
     title: "Content Marketing",
     heroHighlight: "That Builds Trust & Demand.",
     shortDescription:
-      "Turn complex ideas into compelling content that attracts and converts buyers.",
+      "Educate B2B buyers with strategic blogs, case studies, and technical content that supports research and sales conversations.",
     fullDescription:
       "Develop high-value content that builds trust and generates qualified demand.",
     intro:
@@ -162,7 +162,7 @@ export const SERVICES: Service[] = [
     title: "Demand Generation",
     heroHighlight: "That Accelerates Business Growth.",
     shortDescription:
-      "Accelerate business growth with data-driven demand generation and lead acquisition.",
+      "Create and capture demand through targeted B2B campaigns that attract relevant buyers and generate qualified pipeline opportunities.",
     fullDescription:
       "Accelerate business growth with data-driven demand generation and lead acquisition.",
     intro:
@@ -195,7 +195,7 @@ export const SERVICES: Service[] = [
     title: "Account-Based Marketing",
     heroHighlight: "That Wins Enterprise Accounts.",
     shortDescription:
-      "Win enterprise accounts through personalized campaigns and strategic engagement.",
+      "Engage high-value target accounts with personalized campaigns aligned to buying committees, account priorities, and sales goals.",
     fullDescription:
       "Win enterprise accounts through personalized campaigns and strategic engagement.",
     intro:
@@ -228,7 +228,7 @@ export const SERVICES: Service[] = [
     title: "Campaign Execution",
     heroHighlight: "That Converts Prospects Into Opportunities.",
     shortDescription:
-      "Deliver multi-channel campaigns that convert prospects into qualified opportunities.",
+      "Plan, launch, and optimize multi-channel B2B campaigns across paid media, email, and other channels to convert buyer interest.",
     fullDescription:
       "Deliver multi-channel campaigns that convert prospects into qualified opportunities.",
     intro:
@@ -260,7 +260,7 @@ export const SERVICES: Service[] = [
     title: "Marketing Automation",
     heroHighlight: "That Generates Qualified Leads.",
     shortDescription:
-      "Automate customer journeys to improve engagement, lead nurturing, and conversions.",
+      "Connect CRM and marketing workflows to nurture leads, streamline follow-ups, and support consistent buyer engagement.",
     fullDescription:
       "Create automated marketing workflows that generate qualified leads and improve efficiency.",
     intro:
@@ -294,7 +294,7 @@ export const SERVICES: Service[] = [
     title: "SEO & Search Visibility",
     heroHighlight: "That Drives Qualified Traffic.",
     shortDescription:
-      "Increase search visibility with strategic B2B SEO and Technical SEO.",
+      "Improve organic search visibility with B2B keyword strategy, technical SEO, and content optimization that attracts relevant buyers.",
     fullDescription:
       "Increase search visibility with strategic B2B SEO and Technical SEO.",
     intro:
@@ -326,7 +326,7 @@ export const SERVICES: Service[] = [
     title: "Website Optimisation",
     heroHighlight: "That Drives Business Growth.",
     shortDescription:
-      "Transform your website into a high-converting platform for sustainable business growth.",
+      "Improve website experience, landing pages, and conversion paths to turn relevant B2B traffic into enquiries and opportunities.",
     fullDescription:
       "Transform your website into a high-converting platform for sustainable business growth.",
     intro:
@@ -358,7 +358,7 @@ export const SERVICES: Service[] = [
     title: "Analytics & Reporting",
     heroHighlight: "That Drives Smarter Growth Decisions.",
     shortDescription:
-      "Measure marketing performance with actionable insights that drive smarter growth decisions.",
+      "Track marketing performance, campaign attribution, and pipeline contribution through actionable dashboards and reporting.",
     fullDescription:
       "Measure marketing performance with actionable insights that drive smarter growth decisions.",
     intro:
@@ -390,7 +390,7 @@ export const SERVICES: Service[] = [
     title: "GTM Execution",
     heroHighlight: "That Drives Successful Product Launches.",
     shortDescription:
-      "Launch products with a strategic go-to-market plan that accelerates business growth.",
+      "Bring products and solutions to market with coordinated positioning, launch campaigns, demand generation, and sales enablement.",
     fullDescription:
       "We execute go-to-market strategies that connect positioning, messaging, demand generation and sales activation to help B2B technology, robotics and automation companies enter markets and accelerate growth.",
     intro:

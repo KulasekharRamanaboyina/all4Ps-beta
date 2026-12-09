@@ -9,14 +9,14 @@ import CtaSection from "@/app/components/cta/CtaSection";
 
 /* ================= SEO METADATA ================= */
 export const metadata: Metadata = {
-  title: "Services | all4Ps",
+  title: "B2B Marketing & Growth Services | all4Ps",
   description:
-    "Explore all B2B growth, marketing, and GTM services by all4Ps. Strategy-led execution designed to drive real pipeline and revenue outcomes.",
+    "Explore B2B marketing and growth services for technology companies, from brand positioning and content to demand generation, SEO and go-to-market execution.",
   alternates: {
     canonical: "https://www.all4ps.co/services",
   },
   openGraph: {
-    title: "Services | all4Ps",
+    title: "B2B Marketing & Growth Services | all4Ps",
     description:
       "Explore all B2B growth, marketing, and GTM services by all4Ps. Strategy-led execution designed to drive real pipeline and revenue outcomes.",
     url: "https://www.all4ps.co/services",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Services | all4Ps",
+    title: "B2B Marketing & Growth Services | all4Ps",
     description:
       "B2B growth, marketing, and GTM services by all4Ps — built for clarity, scale, and revenue.",
     images: ["https://www.all4ps.co/images/og/marketing-strategy.jpg"],
@@ -48,7 +48,7 @@ export default function ServicesPage() {
       <ServicesList />
       <ServicesFramework />
       <ServicesCaseStudies />
-      <ServicesTestimonials />
+      {/* <ServicesTestimonials /> */}
 
       {/* FAQ Section */}
       {/* <FAQSection faqs={servicesFaqs} /> */}
