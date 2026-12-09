@@ -1,17 +1,17 @@
 export const servicesMeta = {
   "brand-strategy": {
     title:
-      "B2B Brand Strategy for Technology & Robotics Companies | all4Ps",
+  "B2B Brand Strategy for Technology & Robotics Companies",
     description:
-      "Build a stronger B2B brand with strategic positioning, market research, and messaging that differentiates your business and drives sustainable growth.",
+      "Build a stronger B2B brand with strategic positioning, market research and messaging. Explore brand strategy services for technology, robotics and industrial businesses.",
     canonical: "https://www.all4ps.co/services/brand-strategy",
     ogImage: "/images/og/brand-strategy-og.jpg",
   },
 
   "positioning-messaging": {
-    title: "B2B Positioning & Messaging for Technology Companies | all4Ps",
+    title: "B2B Positioning & Messaging Services for Technology Companies | all4Ps",
     description:
-      "Build clear B2B positioning and messaging that communicates your value, builds buyer trust, and helps technology companies make confident buying decisions.",
+      "Build a clear B2B positioning and messaging strategy for technology, robotics and industrial businesses. Define your value proposition and communicate why buyers should choose you.",
     canonical: "https://www.all4ps.co/services/positioning-messaging",
     ogImage: "/images/og/positioning-messaging-og.jpg",
   },

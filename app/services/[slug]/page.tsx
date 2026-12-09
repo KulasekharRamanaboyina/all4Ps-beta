@@ -718,9 +718,51 @@ export default async function ServiceDetail({ params }: PageProps) {
             name: `${service.title} Services`,
             serviceType: service.title,
             url: `https://www.all4ps.co/services/${slug}`,
-            description:
-              service.shortDescription ||
-              `${service.title} services by all4Ps helping B2B companies drive pipeline and revenue.`,
+            // description:
+            //   service.shortDescription ||
+            //   `${service.title} services by all4Ps helping B2B companies drive pipeline and revenue.`,
+          
+description:
+  ({
+    "brand-strategy":
+      "Brand strategy services for B2B technology, robotics and industrial businesses, including brand discovery, market research, brand positioning, value proposition development and messaging frameworks.",
+
+    "positioning-messaging":
+      "B2B positioning and messaging services that help technology, robotics and industrial businesses define their value proposition, differentiate their offering and communicate clearly with decision-makers.",
+
+    "thought-leadership":
+      "B2B thought leadership services for technology, robotics and industrial businesses, including executive narratives, technical content, industry insights and authority-building strategies.",
+
+    "content-marketing":
+      "B2B content marketing services for technology, robotics and industrial businesses, including technical blogs, case studies, whitepapers, content strategy and multi-channel distribution.",
+
+    "demand-generation":
+      "B2B demand generation services for technology, robotics and industrial businesses, including campaign strategy, lead generation, account-based campaigns, landing pages and lead nurturing.",
+
+    abm:
+      "Account-based marketing services for B2B technology, robotics and industrial companies, including ideal customer profile mapping, target account research, buyer engagement and personalized campaigns.",
+
+    "campaign-execution":
+      "B2B campaign execution services for technology, robotics and industrial businesses, including multi-channel campaign management, paid social and search, lead nurturing and performance optimization.",
+
+    "marketing-automation":
+      "Marketing automation services for B2B businesses, including CRM integration, lead scoring, automated nurturing workflows, lifecycle management and marketing process optimization.",
+
+    "seo-visibility":
+      "B2B SEO services for technology, robotics and industrial businesses, including technical SEO, keyword research, on-page optimization, content strategy and organic search visibility.",
+
+    "website-optimisation":
+      "Website optimization services for B2B businesses, including user experience improvements, landing page optimization, conversion rate optimization and website performance enhancements.",
+
+    "analytics-reporting":
+      "Marketing analytics and reporting services for B2B businesses, including GA4 configuration, conversion tracking, attribution analysis, performance dashboards and pipeline reporting.",
+
+    "gtm-execution":
+      "Go-to-market services for B2B technology, robotics and industrial businesses, including product positioning, launch planning, pricing and packaging, market expansion and sales enablement."
+  } as Record<string, string>)[slug] ||
+  service.shortDescription ||
+  `${service.title} services by all4Ps helping B2B companies drive pipeline and revenue.`,
+
             provider: {
               "@type": "Organization",
               name: "all4Ps",
