@@ -36,16 +36,16 @@ export const servicesMeta = {
   "demand-generation": {
     title: "B2B Demand Generation Services for Technology & Robotics",
     description:
-      "Drive qualified demand with data-driven B2B demand generation, lead generation, and account-based campaigns that accelerate pipeline growth.",
+      "Build qualified B2B demand with targeted campaigns, buyer-focused content and account-based programmes for technology, robotics and industrial companies. Turn market interest into sales opportunities.",
     canonical: "https://www.all4ps.co/services/demand-generation",
     ogImage: "/images/og/demand-generation-og.jpg",
   },
 
   abm: {
     title:
-      "B2B Account-Based Marketing Agency for Robotics & Technology | all4Ps",
+      "B2B Account-Based Marketing Services for Technology & Robotics",
     description:
-      "Win high-value enterprise accounts with personalized ABM campaigns, ICP mapping, lead generation, and strategic engagement that accelerates conversions.",
+      "Engage high-value B2B accounts with ICP-led targeting, account research and personalised, multi-channel campaigns. Build stronger buying-group relationships and create qualified pipeline opportunities.",
     canonical: "https://www.all4ps.co/services/abm",
     ogImage: "/images/og/abm-og.jpg",
   },

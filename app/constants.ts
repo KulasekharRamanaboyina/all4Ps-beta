@@ -34,7 +34,7 @@ export const SERVICES: Service[] = [
     fullDescription:
       "Develop a strategic brand foundation that positions your business for sustainable growth.",
     intro:
-      "We help B2B technology, robotics and industrial businesses define a clear brand position, communicate their distinct value and build a consistent foundation for market growth.",
+      "We help B2B technology, robotics and industrial businesses define a clear brand position, communicate their distinct value and build a consistent foundation for market growth",
     titleCTA: { label: "Define Brand Strategy", link: "/contact" },
     features: [
       "Brand Positioning Strategy",
@@ -197,29 +197,29 @@ outcomesHeadingMetrics: [
     shortDescription:
       "Engage high-value target accounts with personalized campaigns aligned to buying committees, account priorities, and sales goals",
     fullDescription:
-      "Win enterprise accounts through personalized campaigns and strategic engagement.",
+      "Identify the accounts that matter most, understand their buying groups and create personalised engagement strategies that move high-value B2B relationships forward.We combine ICP mapping, account research, personalized content, demand generation and marketing automation to engage the right decision-makers. Our ABM approach helps B2B technology, robotics and automation companies reach target accounts, strengthen engagement and generate qualified pipeline.",
     intro:
-      "Win enterprise accounts through personalized campaigns, strategic engagement, and account-based marketing built to drive long-term business growth.",
+      "We help B2B technology, robotics and industrial businesses identify high-value accounts, engage key decision-makers and build meaningful relationships through personalised marketing strategies",
     titleCTA: { label: "Launch ABM Campaigns", link: "/contact" },
     features: [
-      "Ideal Customer Profile (ICP) Mapping",
-      "B2B Lead Generation",
-      "Marketing Automation ",
-      "ABM Orchestration & Reporting",
+      "Target Account Selection",
+      "Buying-Group Mapping",
+      "Account Personalisation",
+      "Multi-Channel Engagement",
     ],
     outcomesHeading: "Expected Outcomes",
-    outcomesHeadingMetrics: [
-      { label: "Higher", value: "Enterprise Conversions" },
-      { label: "Stronger", value: "Account Relationships" },
-    ],
+   outcomesHeadingMetrics: [
+  { label: "Higher", value: "Account Engagement" },
+  { label: "Stronger", value: "Enterprise Relationships" },
+],
     outComesHeadingImage: "/images/services/growth-marketing.webp",
     iconName: "Target",
     caseStudyIds: ["unbox", "anscer"],
     bottomCTA: {
       heading: "Ready to Target Key Accounts?",
       subText:
-        "We build and execute high-converting multi-touch ABM playbooks.",
-      label: "Start Targeting",
+        "We help your team engage priority accounts through personalised, multi-channel ABM campaigns.",
+      label: "Discuss Your Target Accounts",
       link: "/contact",
     },
   },
