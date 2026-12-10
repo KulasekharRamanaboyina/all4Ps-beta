@@ -168,7 +168,7 @@ export const serviceFaqs: Record<string, FAQItem[]> = {
     },
     {
       q: "Which channels do you use for demand generation?",
-      a: "We build integrated demand generation programs using channels such as LinkedIn, Google, email marketing, content marketing, SEO, and paid retargeting based on your audience and business objectives.",
+     a: "We use channels such as LinkedIn, Google, email marketing, SEO, content marketing and paid campaigns. The right mix depends on your target audience, buying journey and campaign objectives.",
     },
     {
       q: "How do you improve lead quality instead of just lead quantity?",

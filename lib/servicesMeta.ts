@@ -34,7 +34,7 @@ export const servicesMeta = {
   },
 
   "demand-generation": {
-    title: "B2B Demand Generation Agency for Robotics & Technology | all4Ps",
+    title: "B2B Demand Generation Services for Technology & Robotics",
     description:
       "Drive qualified demand with data-driven B2B demand generation, lead generation, and account-based campaigns that accelerate pipeline growth.",
     canonical: "https://www.all4ps.co/services/demand-generation",

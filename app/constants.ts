@@ -163,22 +163,22 @@ export const SERVICES: Service[] = [
     heroHighlight: "That Accelerates Business Growth.",
     shortDescription:
       "Create and capture demand through targeted B2B campaigns that attract relevant buyers and generate qualified pipeline opportunities",
-    fullDescription:
-      "Accelerate business growth with data-driven demand generation and lead acquisition.",
-    intro:
-      "Accelerate B2B growth with demand generation strategies that help technology, robotics and automation companies reach high-value buyers, build pipeline and generate qualified opportunities",
+   fullDescription:
+  "Build a stronger demand pipeline by attracting the right buyers and creating meaningful sales opportunities.",
+   intro:
+  "We help B2B technology, robotics and industrial companies reach the right buying teams through targeted campaigns, relevant content and coordinated demand programmes that create measurable sales opportunities",
     titleCTA: { label: "Generate Inbound", link: "/contact" },
-    features: [
-      "Demand Generation Strategy",
-      "Lead Generation Programs",
-      "Account-Based Campaigns",
-      "High-Converting Landing Page Design",
-    ],
+   features: [
+  "ICP & Audience Strategy",
+  "Integrated Campaign Planning",
+  "Account-Based Programmes",
+  "Lead Nurture & Conversion",
+],
     outcomesHeading: "Expected Outcomes",
-    outcomesHeadingMetrics: [
-      { label: "Faster", value: "Pipeline Growth" },
-      { label: "Higher", value: "Qualified Leads" },
-    ],
+outcomesHeadingMetrics: [
+  { label: "Stronger", value: "Market Demand" },
+  { label: "Better", value: "Lead Quality" },
+],
     outComesHeadingImage: "/images/services/growth-marketing.webp",
     iconName: "Workflow",
     caseStudyIds: ["unbox", "synergy"],
@@ -186,7 +186,7 @@ export const SERVICES: Service[] = [
       heading: "Ready to Capture Real Demand?",
       subText:
         "Turn commercial strategy into high-intent inbound opportunities.",
-      label: "Launch Engine",
+      label: "Book a Strategy Call",
       link: "/contact",
     },
   },
