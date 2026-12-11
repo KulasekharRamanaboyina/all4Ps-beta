@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "Robotics Marketing Agency for B2B Growth | all4Ps",
+    title: "Robotics Marketing Agency for B2B & Industrial Automation | all4Ps",
 
     description:
       "B2B marketing for robotics and industrial automation companies. all4Ps helps clarify positioning, build visibility and generate qualified demand.",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Robotics Marketing Agency for B2B Growth | all4Ps",
+    title: "Robotics Marketing Agency for B2B & Industrial Automation | all4Ps",
     description:
       "B2B marketing for robotics and industrial automation companies. all4Ps helps clarify positioning, build visibility and generate qualified demand.",
   },
