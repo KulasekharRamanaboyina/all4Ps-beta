@@ -18,17 +18,17 @@ export const servicesMeta = {
 
   "thought-leadership": {
     title:
-      "B2B Thought Leadership Services | Build Industry Authority | all4Ps",
+      "B2B Thought Leadership Services for Technology Companies",
     description:
-      "Build industry authority with strategic content, executive insights, and technical storytelling that strengthens credibility and earns B2B buyer trust.",
+      "Build B2B industry authority with executive thought leadership and technical content. Strengthen credibility and earn trust with technology buyers.",
     canonical: "https://www.all4ps.co/services/thought-leadership",
     ogImage: "/images/og/thought-leadership-og.jpg",
   },
 
   "content-marketing": {
-    title: "B2B Content Marketing Services | Build Trust & Demand | all4Ps",
+    title: "B2B Content Marketing Services for Technology Companies",
     description:
-      "Create high-value B2B content that educates buyers, builds trust, showcases expertise, and generates qualified demand for your business.",
+      "Create B2B content that simplifies complex solutions, supports buyer decisions and improves search visibility for technology, SaaS, robotics and industrial businesses.",
     canonical: "https://www.all4ps.co/services/content-marketing",
     ogImage: "/images/og/content-marketing-og.jpg",
   },

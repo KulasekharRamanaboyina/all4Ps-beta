@@ -95,11 +95,11 @@ export const SERVICES: Service[] = [
     heroHighlight: "That Builds Industry Trust.",
     shortDescription:
       "Build industry authority with executive insights, expert perspectives, and technical content that earns trust with B2B buyers",
-    fullDescription:
-      "Establish industry authority through strategic content and executive insights that build lasting credibility.",
-    intro:
-      "Establish industry authority through strategic content, executive insights, and technical storytelling that earns trust and drives influence.",
-    titleCTA: { label: "Build Authority", link: "/contact" },
+   fullDescription:
+  "Develop a strategic thought leadership foundation that builds industry authority and earns buyer trust.",
+   intro:
+  "We help B2B technology, robotics and industrial businesses turn their leadership expertise into compelling industry insights, build market authority and earn the trust of potential buyers through strategic thought leadership",
+      titleCTA: { label: "Build Authority", link: "/contact" },
     features: [
       "Executive Narrative Development",
       "Technical Content Marketing",
@@ -129,9 +129,9 @@ export const SERVICES: Service[] = [
     shortDescription:
       "Educate B2B buyers with strategic blogs, case studies, and technical content that supports research and sales conversations",
     fullDescription:
-      "Develop high-value content that builds trust and generates qualified demand.",
+      "Plan and create search-focused blog articles and website content using topic research, keyword mapping and search intent.",
     intro:
-      "Develop high-value content that educates buyers, builds trust, and generates qualified demand for your business",
+      "We help B2B technology, robotics and industrial businesses create strategic content that educates buyers, simplifies complex solutions, builds trust and supports demand generation",
     titleCTA: { label: "Accelerate Content", link: "/contact" },
     features: [
       "B2B Content Marketing",
@@ -148,10 +148,10 @@ export const SERVICES: Service[] = [
     iconName: "PenTool",
     caseStudyIds: ["kloudlite", "anzo"],
     bottomCTA: {
-      heading: "Ready for Quality Content?",
+      heading: "Ready to Create Content That Moves Buyers?",
       subText:
-        "We write B2B content that connects directly with enterprise decision makers.",
-      label: "Start Producing",
+        "We create strategic B2B content that educates decision-makers, builds trust and supports your business growth.",
+      label: "Start a Conversation",
       link: "/contact",
     },
   },
