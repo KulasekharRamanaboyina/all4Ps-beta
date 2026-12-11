@@ -39,10 +39,15 @@ export default function ContactClient() {
 
   const [toast, setToast] = useState<null | "success" | "error">(null);
   const [loading, setLoading] = useState(false);
-
+ 
   // Calendar State
-  const [selectedDay, setSelectedDay] = useState<number>(21);
-  const [selectedTime, setSelectedTime] = useState<string>("11:30 AM");
+  const [currentMonth, setCurrentMonth] = useState(() => {
+    const today = new Date();
+    return new Date(today.getFullYear(), today.getMonth(), 1);
+  });
+
+  const [selectedDate, setSelectedDate] = useState<Date | null>(null);
+  const [selectedTime, setSelectedTime] = useState<string | null>(null);
 
   const availableSlots = [
     "10:00 AM",
@@ -52,18 +57,68 @@ export default function ContactClient() {
     "05:00 PM",
   ];
 
-  // May 2026 Calendar Layout
+  // Dynamic Calendar Layout
   const calendarDays = useMemo(() => {
-    const offset = 5; // Sunday, Monday, Tuesday, Wednesday, Thursday are empty
+    const year = currentMonth.getFullYear();
+    const month = currentMonth.getMonth();
+
+    const firstDay = new Date(year, month, 1).getDay();
+    const totalDays = new Date(year, month + 1, 0).getDate();
+
     const days: (number | null)[] = [];
-    for (let i = 0; i < offset; i++) {
+
+    for (let i = 0; i < firstDay; i++) {
       days.push(null);
     }
-    for (let d = 1; d <= 31; d++) {
-      days.push(d);
+
+    for (let day = 1; day <= totalDays; day++) {
+      days.push(day);
     }
+
     return days;
-  }, []);
+  }, [currentMonth]);
+
+
+  // Calendar Helpers
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+
+  const monthLabel = currentMonth.toLocaleDateString("en-US", {
+    month: "long",
+    year: "numeric",
+  });
+
+  const selectedDateLabel = selectedDate
+    ? selectedDate.toLocaleDateString("en-US", {
+        weekday: "long",
+        month: "long",
+        day: "numeric",
+      })
+    : "Select a date";
+
+  const goToPreviousMonth = () => {
+    const current = new Date(today.getFullYear(), today.getMonth(), 1);
+
+    if (currentMonth > current) {
+      setCurrentMonth(
+        new Date(
+          currentMonth.getFullYear(),
+          currentMonth.getMonth() - 1,
+          1
+        )
+      );
+    }
+  };
+
+  const goToNextMonth = () => {
+    setCurrentMonth(
+      new Date(
+        currentMonth.getFullYear(),
+        currentMonth.getMonth() + 1,
+        1
+      )
+    );
+  };
 
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -321,17 +376,34 @@ export default function ContactClient() {
               </p>
             </div>
 
-            {/* Calendar Card Widget */}
+           
+{/* Calendar Card Widget */}
             <div className="rounded-2xl border border-white/5 bg-[#0d0d14] p-4">
               <div className="flex items-center justify-between mb-3 pb-2 border-b border-white/5">
                 <h4 className="text-xs font-bold text-white uppercase tracking-wider">
-                  May 2026
+                  {monthLabel}
                 </h4>
+
                 <div className="flex gap-2">
-                  <button className="p-1 rounded bg-white/5 hover:bg-white/10 text-gray-400 hover:text-white transition-colors">
+                  <button
+                    type="button"
+                    onClick={goToPreviousMonth}
+                    disabled={
+                      currentMonth.getFullYear() === today.getFullYear() &&
+                      currentMonth.getMonth() === today.getMonth()
+                    }
+                    aria-label="Previous month"
+                    className="p-1 rounded bg-white/5 hover:bg-white/10 text-gray-400 hover:text-white disabled:opacity-30 disabled:cursor-not-allowed"
+                  >
                     <ChevronLeft className="w-3.5 h-3.5" />
                   </button>
-                  <button className="p-1 rounded bg-white/5 hover:bg-white/10 text-gray-400 hover:text-white transition-colors">
+
+                  <button
+                    type="button"
+                    onClick={goToNextMonth}
+                    aria-label="Next month"
+                    className="p-1 rounded bg-white/5 hover:bg-white/10 text-gray-400 hover:text-white"
+                  >
                     <ChevronRight className="w-3.5 h-3.5" />
                   </button>
                 </div>
@@ -339,13 +411,9 @@ export default function ContactClient() {
 
               {/* Day Labels */}
               <div className="grid grid-cols-7 gap-1 text-center text-[9px] text-gray-500 font-bold uppercase tracking-wider mb-2">
-                <span>Sun</span>
-                <span>Mon</span>
-                <span>Tue</span>
-                <span>Wed</span>
-                <span>Thu</span>
-                <span>Fri</span>
-                <span>Sat</span>
+                {["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].map((day) => (
+                  <span key={day}>{day}</span>
+                ))}
               </div>
 
               {/* Calendar Grid */}
@@ -354,15 +422,31 @@ export default function ContactClient() {
                   if (day === null) {
                     return <div key={`empty-${idx}`} />;
                   }
-                  const isSelected = selectedDay === day;
+
+                  const date = new Date(
+                    currentMonth.getFullYear(),
+                    currentMonth.getMonth(),
+                    day,
+                  );
+                  const isPastDate = date < today;
+                  const isSelected = selectedDate?.getTime() === date.getTime();
+
                   return (
                     <button
                       key={`day-${day}`}
-                      onClick={() => setSelectedDay(day)}
+                      type="button"
+                      disabled={isPastDate}
+                      aria-pressed={isSelected}
+                      onClick={() => {
+                        setSelectedDate(date);
+                        setSelectedTime(null);
+                      }}
                       className={`h-7 rounded-full flex items-center justify-center text-xs font-medium transition-all ${
                         isSelected
                           ? "bg-brand-purple text-white shadow-[0_0_10px_rgba(168,85,247,0.4)]"
-                          : "text-gray-300 hover:bg-white/5"
+                          : isPastDate
+                            ? "text-gray-700 cursor-not-allowed"
+                            : "text-gray-300 hover:bg-white/5"
                       }`}
                     >
                       {day}
@@ -375,28 +459,39 @@ export default function ContactClient() {
               <div className="mt-4 pt-3 border-t border-white/5 space-y-2">
                 <div className="flex items-center justify-between text-xs text-gray-400">
                   <span className="font-semibold text-white">
-                    Thursday, May {selectedDay}
+                    {selectedDateLabel}
                   </span>
                   <span>Available slots</span>
                 </div>
-                <div className="flex flex-wrap gap-1.5">
-                  {availableSlots.map((time) => {
-                    const isSelected = selectedTime === time;
-                    return (
-                      <button
-                        key={time}
-                        onClick={() => setSelectedTime(time)}
-                        className={`text-[9px] font-semibold px-2.5 py-1 rounded-full transition-all border ${
-                          isSelected
-                            ? "bg-brand-purple border-brand-purple text-white shadow-[0_0_6px_rgba(168,85,247,0.3)]"
-                            : "bg-white/5 border-white/5 text-gray-400 hover:text-white"
-                        }`}
-                      >
-                        {time}
-                      </button>
-                    );
-                  })}
-                </div>
+
+                {selectedDate ? (
+                  <div className="flex flex-wrap gap-1.5">
+                    {availableSlots.map((time) => {
+                      const isSelected = selectedTime === time;
+
+                      return (
+                        <button
+                          key={time}
+                          type="button"
+                          aria-pressed={isSelected}
+                          onClick={() => setSelectedTime(time)}
+                          className={`text-[9px] font-semibold px-2.5 py-1 rounded-full transition-all border ${
+                            isSelected
+                              ? "bg-brand-purple border-brand-purple text-white shadow-[0_0_6px_rgba(168,85,247,0.3)]"
+                              : "bg-white/5 border-white/5 text-gray-400 hover:text-white"
+                          }`}
+                        >
+                          {time}
+                        </button>
+                      );
+                    })}
+                  </div>
+                ) : (
+                  <p className="text-[10px] text-gray-500">
+                    Please select a date to view available slots.
+                  </p>
+                )}
+
                 <p className="text-[9px] text-gray-500 italic mt-1">
                   Time zone: Asia/Kolkata (GMT +5:30)
                 </p>
@@ -584,139 +679,7 @@ export default function ContactClient() {
         </div>
       </section>
 
-      {/* ================= TRUSTED BY LOGOS + METRICS (one frame) ================= */}
-      <section className="max-w-7xl mx-auto px-6 lg:px-12 py-10 relative z-10 border-t border-white/5 bg-white/[0.01]">
-        {/* Logos ribbon */}
-        <div className="text-center mb-5">
-          <p className="text-xs text-gray-400 uppercase tracking-widest font-bold">
-            Trusted by{" "}
-            <span className="bg-gradient-to-r from-brand-purple to-fuchsia-400 bg-clip-text text-transparent">
-              Growth-Focused
-            </span>{" "}
-            Companies
-          </p>
-        </div>
-        <div className="grid grid-cols-2 md:grid-cols-5 gap-6 items-center justify-center opacity-40 hover:opacity-60 transition-opacity duration-300 mb-10">
-          <div className="flex justify-center text-base font-extrabold text-white select-none">
-            A
-          </div>
-          <div className="flex justify-center text-sm font-semibold tracking-wider text-white select-none font-mono">
-            Flexdi
-          </div>
-          <div className="flex justify-center text-xs font-bold tracking-widest text-white uppercase select-none">
-            unbox ROBOTICS
-          </div>
-          <div className="flex justify-center text-xs font-bold tracking-widest text-white uppercase select-none">
-            anscer ROBOTICS
-          </div>
-          <div className="flex justify-center text-sm font-extrabold tracking-widest text-white uppercase select-none">
-            vedanta
-          </div>
-        </div>
-
-        {/* Metrics grid */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-          <div className="p-4 rounded-2xl border border-white/5 bg-[#0d0d14] flex items-center gap-3 group hover:border-brand-purple/20 transition-all duration-300">
-            <div className="w-9 h-9 rounded-xl bg-brand-purple/10 border border-brand-purple/20 flex items-center justify-center text-brand-purple flex-shrink-0">
-              <Users className="w-4 h-4" />
-            </div>
-            <div>
-              <h4 className="text-2xl font-extrabold text-white leading-tight">
-                50+
-              </h4>
-              <p className="text-[10px] text-gray-500 font-bold uppercase tracking-wider mt-0.5">
-                Companies Served
-              </p>
-            </div>
-          </div>
-          <div className="p-4 rounded-2xl border border-white/5 bg-[#0d0d14] flex items-center gap-3 group hover:border-brand-purple/20 transition-all duration-300">
-            <div className="w-9 h-9 rounded-xl bg-brand-purple/10 border border-brand-purple/20 flex items-center justify-center text-brand-purple flex-shrink-0">
-              <Clock className="w-4 h-4 animate-pulse" />
-            </div>
-            <div>
-              <h4 className="text-2xl font-extrabold text-white leading-tight">
-                24 hrs
-              </h4>
-              <p className="text-[10px] text-gray-500 font-bold uppercase tracking-wider mt-0.5">
-                Avg Response Time
-              </p>
-            </div>
-          </div>
-          <div className="p-4 rounded-2xl border border-white/5 bg-[#0d0d14] flex items-center gap-3 group hover:border-brand-purple/20 transition-all duration-300">
-            <div className="w-9 h-9 rounded-xl bg-brand-purple/10 border border-brand-purple/20 flex items-center justify-center text-brand-purple flex-shrink-0">
-              <CheckSquare className="w-4 h-4" />
-            </div>
-            <div>
-              <h4 className="text-2xl font-extrabold text-white leading-tight">
-                95%
-              </h4>
-              <p className="text-[10px] text-gray-500 font-bold uppercase tracking-wider mt-0.5">
-                Retention Rate
-              </p>
-            </div>
-          </div>
-          <div className="p-4 rounded-2xl border border-white/5 bg-[#0d0d14] flex items-center gap-3 group hover:border-brand-purple/20 transition-all duration-300">
-            <div className="w-9 h-9 rounded-xl bg-brand-purple/10 border border-brand-purple/20 flex items-center justify-center text-brand-purple flex-shrink-0">
-              <Target className="w-4 h-4" />
-            </div>
-            <div>
-              <h4 className="text-2xl font-extrabold text-white leading-tight">
-                100%
-              </h4>
-              <p className="text-[10px] text-gray-500 font-bold uppercase tracking-wider mt-0.5">
-                Tailored Strategy
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ================= OFFICE LOCATION & MAP ================= */}
-      <section className="max-w-7xl mx-auto px-6 lg:px-12 py-8 relative z-10 border-t border-white/5">
-        <div className="grid lg:grid-cols-12 gap-8 items-center">
-          {/* Map Embed Column */}
-          <div className="lg:col-span-8">
-            <div className="rounded-3xl overflow-hidden border border-white/5 shadow-2xl relative h-[300px] bg-[#0d0d14]">
-              {/* Premium Dark Filtered Google Map Embed */}
-              <iframe
-                title="Office Location Map"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.9712959632863!2d77.71261309999999!3d12.9736859!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae11d13f9fcfb5%3A0xc0788cd7ab698b63!2sEvolve%20Coworking%20Space%20Doddanakundi!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
-                width="100%"
-                height="100%"
-                style={{
-                  border: 0,
-                  filter:
-                    "invert(1) hue-rotate(220deg) saturate(3) brightness(0.55) contrast(1.1)",
-                }}
-                allowFullScreen={true}
-                loading="lazy"
-              />
-            </div>
-          </div>
-
-          {/* Office Address Details Column */}
-          <div className="lg:col-span-4 space-y-6">
-            <div className="rounded-2xl border border-white/5 bg-[#0d0d14] p-6 space-y-6">
-              <div className="flex items-center gap-3 border-b border-white/5 pb-3">
-                <MapPin className="w-5 h-5 text-brand-purple" />
-                <h3 className="font-bold text-white text-sm">Our Office</h3>
-              </div>
-              <p className="text-gray-300 text-sm leading-relaxed font-semibold">
-                Evolve - Coworking Space In Whitefield, Doddanakundi, Industrial
-                Area 2, Bengaluru, Karnataka 560048
-              </p>
-              <a
-                href="https://maps.google.com/?q=Evolve+-+Coworking+Space+In+Whitefield,+Doddanakundi,+Industrial+Area+2,+Bengaluru,+Karnataka+560048"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full border border-brand-purple/40 text-brand-purple hover:bg-brand-purple hover:text-white text-xs font-semibold tracking-wider transition-all duration-300"
-              >
-                Get Directions <ExternalLink className="w-3.5 h-3.5" />
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
+    
 
       {/* ================= PRE-FOOTER CTA ================= */}
       <CtaSection />
