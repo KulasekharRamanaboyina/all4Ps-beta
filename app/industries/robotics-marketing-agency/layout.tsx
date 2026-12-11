@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 
 export const metadata: Metadata = {
-  title: "Robotics Marketing Agency for B2B Growth | all4Ps",
+  title: "Robotics Marketing Agency for B2B & Industrial Automation",
 
   description:
     "B2B marketing for robotics and industrial automation companies. all4Ps helps clarify positioning, build visibility and generate qualified demand.",
