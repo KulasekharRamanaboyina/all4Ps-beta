@@ -10,7 +10,7 @@ export const homeFaqs: FAQItem[] = [
   },
   {
     q: "Which businesses does all4Ps work with?",
-    a: "We primarily partner with B2B companies across SaaS, AI, Robotics, Industrial Automation, Manufacturing, Logistics, and other technology-driven industries. Whether you're a startup, a scaling business, or an enterprise, we tailor our approach to your growth stage and business objectives.",
+    a: "We primarily work with established B2B companies in robotics, industrial automation, manufacturing and selected technology sectors. We are best suited to businesses with a defined product, clear growth goals and a need for strategic marketing support. Engagement fit depends on objectives, scope and investment.",
   },
   {
     q: "What makes all4Ps different from traditional marketing agencies?",

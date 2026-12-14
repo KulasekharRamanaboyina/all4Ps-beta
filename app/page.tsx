@@ -11,6 +11,8 @@ import ServicesSection from "./components/home/Services/ServicesSection";
 import SuccessStoriesSection from "./components/home/SuccessStories/SuccessStoriesSection";
 import CTASection from "./components/cta/CtaSection";
 import RoboticsIndustrySection from "./components/home/Industries/RoboticsIndustrySection";
+import WhoWeWorkWithSection from "./components/home/Industries/WhoWeWorkWithSection";
+import BuyerChallengesSection from "./components/home/BuyerChallenges/BuyerChallengesSection";
 
 import {
   ArrowRight,
@@ -88,29 +90,28 @@ export default function Page() {
         <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 items-center gap-6 md:gap-10 lg:gap-14 min-h-screen pt-20 md:pt-24 lg:pt-0 pb-4">
             {/* LEFT CONTENT */}
-            <div className="text-center lg:text-left lg:self-center">
+            <div className="text-center lg:text-left lg:self-center lg:-translate-y-3">
               {/* <span className="inline-flex items-center rounded-full border border-brand-purple/40 bg-brand-purple/10 px-4 py-2 text-sm font-semibold text-brand-purple"> */}
               <span className="inline-flex items-center rounded-full border border-brand-purple/30 bg-brand-purple/10 px-5 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-brand-purple">
                 STRATEGY. EXECUTION. GROWTH.
               </span>
-
-              <h1 className="mt-3 max-w-2xl text-2xl sm:text-4xl md:text-5xl lg:text-5xl xl:text-6xl font-extrabold leading-[1.1] sm:leading-[0.95] tracking-tight">
-                Growth Marketing
-                <br />
-                <span className="bg-gradient-to-r from-brand-purple to-fuchsia-400 bg-clip-text text-transparent">
-                  for Innovative
-                </span>
-                <br />
-                B2B Technology Companies.
-              </h1>
+<h1 className="mt-3 max-w-5xl text-2xl sm:text-4xl md:text-4xl lg:text-4xl xl:text-5xl font-extrabold leading-[1.1] tracking-tight">
+  <span className="whitespace-nowrap">
+    B2B Growth Marketing
+  </span>
+  <br />
+  for{" "}
+  <span className="bg-gradient-to-r from-brand-purple to-fuchsia-400 bg-clip-text text-transparent">
+    Robotics, Industrial & Technology Businesses
+  </span>
+</h1>
 
               {/* <p className="mt-8 max-w-xl text-lg text-gray-300 leading-8">
           all4Ps helps industrial, SaaS and technology companies create
           positioning, demand generation and sales enablement systems that
           produce measurable revenue growth.
         </p> */}
-              <p className="mt-3 max-w-lg text-sm sm:text-sm md:text-base leading-6 md:leading-7 text-gray-300">
-               We help established B2B companies in robotics, industrial automation and technology strengthen their market positioning, generate qualified demand and support sustainable business growth through strategic marketing.
+              <p className="mt-5 max-w-lg text-sm sm:text-sm md:text-base leading-6 md:leading-7 text-gray-300">We help established B2B companies turn complex expertise into clear positioning, stronger market authority and qualified demand through strategy-led marketing.  We help established B2B companies in robotics, industrial automation and technology strengthen their market positioning, generate qualified demand and support sustainable business growth through strategic marketing.
               </p>
 
               {/* CTA Buttons */}
@@ -120,7 +121,7 @@ export default function Page() {
                   // className="bg-brand-purple hover:bg-purple-600 text-white px-8 py-4 rounded-md font-semibold transition"
                   className="group bg-brand-purple hover:bg-purple-600 px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-sm sm:text-base font-semibold transition-all duration-300 hover:scale-[1.02]"
                 >
-                  Book a Strategy Call
+                  Discuss Your Growth Goals
                 </Link>
 
                 <Link
@@ -141,6 +142,9 @@ export default function Page() {
         </div>
       </section>
       <LogoRibbon />
+      
+      {/* NEW BUYER CHALLENGES SECTION */}
+<BuyerChallengesSection />
       {/* ================= WHAT WE DO ================= */}
 
       <ApproachSection />
@@ -224,6 +228,8 @@ export default function Page() {
         </div>
       </section> */}
       <ServicesSection />
+      {/* ================= WHO WE WORK WITH ================= */}
+<WhoWeWorkWithSection />
   {/* ================= Industry ================= */}
       <RoboticsIndustrySection />
       {/* ================= SUCCESS STORIES ================= */}

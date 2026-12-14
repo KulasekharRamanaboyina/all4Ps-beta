@@ -14,14 +14,14 @@ export default function ApproachSection() {
           className="text-center mb-20"
         >
           <p className="text-brand-purple text-xs font-semibold tracking-widest uppercase mb-3">
-            Our Approach
-          </p>
-          <h2 className="text-3xl lg:text-5xl font-extrabold text-white tracking-tight max-w-3xl mx-auto leading-tight">
-            From Invisible to <br />
-            <span className="bg-gradient-to-r from-brand-purple to-fuchsia-400 bg-clip-text text-transparent">
-              Unstoppable.
-            </span>
-          </h2>
+    Our Approach
+  </p>
+<h2 className="text-3xl lg:text-5xl font-extrabold text-white tracking-tight max-w-3xl mx-auto leading-tight">
+  A Strategy-Led Approach to
+  <span className="mt-3 block bg-gradient-to-r from-brand-purple to-fuchsia-400 bg-clip-text text-transparent">
+    B2B Growth.
+  </span>
+</h2>
         </motion.div>
 
         {/* Timeline */}

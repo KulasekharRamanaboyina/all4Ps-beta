@@ -15,8 +15,8 @@ interface CtaSectionProps {
 
 export default function CtaSection({
   title,
-  subtitle = "Accelerate business growth with strategic marketing built for ambitious B2B technology companies.",
-  buttonText = "Book a Growth Call",
+  subtitle = "Start with a conversation about your market, buyers and growth priorities. We will assess the challenge and, where there is a fit, recommend a clearly scoped next step.",
+  buttonText = "Discuss Your Growth Goals",
   buttonLink = "/contact",
 }: CtaSectionProps) {
   return (
@@ -47,9 +47,9 @@ export default function CtaSection({
                 </h2>
               ) : (
                 <h2 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight font-display text-white">
-                  Great Ideas Deserve{" "}
+                  Have a B2B Growth{" "}
                   <span className="bg-gradient-to-r from-brand-purple to-fuchsia-400 bg-clip-text text-transparent">
-                    Greater Market Impact.
+                    Challenge to Solve?
                   </span>
                 </h2>
               )}

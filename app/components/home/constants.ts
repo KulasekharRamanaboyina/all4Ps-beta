@@ -5,34 +5,34 @@ export const APPROACH_STEPS = [
     icon: Search,
     title: " Understand the Brand",
     description:
-      "Discover your business, audience, and market to build the right foundation.",
+      "Understand the business, product, market, ideal buyers and current growth challenge.",
   },
   {
     number: "02",
     icon: Crosshair,
     title: "Build the Strategy",
     description:
-      "Develop a tailored marketing strategy aligned with your business goals.",
+      "Define positioning, value proposition, priorities and the marketing plan.",
   },
   {
     number: "03",
     icon: Users,
     title: "Create Meaningful Content",
     description:
-      "Create compelling content that builds trust and engages the right audience.",
+      "Create buyer-relevant technical and thought-leadership content.",
   },
   {
     number: "04",
     icon: BarChart3,
     title: "Execute Growth Campaigns",
     description:
-      "Launch integrated campaigns that generate demand and accelerate pipeline growth.",
+      "Activate the agreed mix of SEO, content, LinkedIn, ABM and campaigns.",
   },
   {
     number: "05",
     icon: TrendingUp,
     title: " Optimize for Results",
     description:
-      "Track KPIs and optimise campaigns using data and insights",
+      "Review agreed KPIs, identify learning and prioritise improvements.",
   },
 ];

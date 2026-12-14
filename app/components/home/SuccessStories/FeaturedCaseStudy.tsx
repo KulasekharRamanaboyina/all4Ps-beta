@@ -79,8 +79,7 @@ md:text-3xl lg:text-4xl leading-tight font-bold text-white"
             className="max-w-full
 lg:max-w-[340px] text-xs md:text-sm leading-relaxed text-gray-400"
           >
-            Strengthened brand positioning, messaging, and digital consistency
-            for long-term growth.
+           Strengthened Unbox Robotics’ brand positioning and messaging, then aligned key digital touchpoints around a consistent brand foundation.
           </p>
         </div>
 
