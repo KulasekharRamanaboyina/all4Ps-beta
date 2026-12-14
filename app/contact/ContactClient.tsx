@@ -48,6 +48,20 @@ export default function ContactClient() {
 
   const [selectedDate, setSelectedDate] = useState<Date | null>(null);
   const [selectedTime, setSelectedTime] = useState<string | null>(null);
+  // Strategy Call Booking State
+const [showBookingForm, setShowBookingForm] = useState(false);
+const [bookingLoading, setBookingLoading] = useState(false);
+const [bookingStatus, setBookingStatus] = useState<
+  null | "success" | "error"
+>(null);
+
+const [bookingData, setBookingData] = useState({
+  name: "",
+  email: "",
+  company: "",
+  jobTitle: "",
+  discussion: "",
+});
 
   const availableSlots = [
     "10:00 AM",
@@ -167,6 +181,47 @@ export default function ContactClient() {
         setTimeout(() => setToast(null), 4000);
       });
   };
+  const handleBookingSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  e.preventDefault();
+
+  if (!selectedDate || !selectedTime) {
+    setBookingStatus("error");
+    return;
+  }
+
+  setBookingLoading(true);
+  setBookingStatus(null);
+
+  emailjs
+    .send(
+      "service_nzi92gg",
+      "template_k6x0b7g",
+      {
+        name: bookingData.name,
+        email: bookingData.email,
+        company: bookingData.company,
+        concern: bookingData.discussion,
+        enquiry_type: "Strategy Call Booking",
+        booking_date: selectedDate.toLocaleDateString("en-US", {
+          weekday: "long",
+          month: "long",
+          day: "numeric",
+          year: "numeric",
+        }),
+        booking_time: selectedTime,
+      },
+      "Jkr6JdoCrHYeiNbqg",
+    )
+    .then(() => {
+      setBookingStatus("success");
+      setBookingLoading(false);
+    })
+    .catch((error) => {
+      console.error("Booking EmailJS Error:", error);
+      setBookingStatus("error");
+      setBookingLoading(false);
+    });
+};
   const handleChange = (
     e: React.ChangeEvent<
       HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
@@ -495,7 +550,18 @@ export default function ContactClient() {
                 <p className="text-[9px] text-gray-500 italic mt-1">
                   Time zone: Asia/Kolkata (GMT +5:30)
                 </p>
-              </div>
+                                {selectedDate && selectedTime && !showBookingForm && (
+                  <button
+                    type="button"
+                    onClick={() => setShowBookingForm(true)}
+                    className="mt-5 w-full rounded-lg bg-[#800080] px-5 py-3 font-semibold text-white transition hover:bg-purple-800"
+                  >
+                    Continue to Booking
+                  </button>
+                )}
+
+
+          </div>
             </div>
           </div>
 
@@ -683,6 +749,145 @@ export default function ContactClient() {
 
       {/* ================= PRE-FOOTER CTA ================= */}
       <CtaSection />
+
+{showBookingForm && (
+  <div
+    className="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 backdrop-blur-sm p-4"
+    onClick={() => setShowBookingForm(false)}
+  >
+   
+<div
+  className="relative w-full max-w-xl max-h-[90vh] overflow-y-auto rounded-2xl border border-white/10 bg-[#100b18] p-6 sm:p-8 shadow-[0_0_40px_rgba(128,0,128,0.2)]"
+  onClick={(e) => e.stopPropagation()}
+>
+  {/* Close Button */}
+  <button
+    type="button"
+    onClick={() => setShowBookingForm(false)}
+    className="absolute right-5 top-5 text-2xl text-gray-400 hover:text-white"
+    aria-label="Close booking form"
+  >
+    ×
+  </button>
+
+  {/* Heading */}
+  <div className="mb-6 pr-8">
+   <h3 className="text-2xl font-bold text-white">
+  Let's Talk Growth.
+</h3>
+<p className="mt-1 text-sm text-gray-400">
+  Tell us what you're working towards. We'll take it from there.
+</p>
+  </div>
+<form onSubmit={handleBookingSubmit} className="space-y-4">
+  {/* Preferred Slot */}
+  <div className="mb-6 rounded-xl border border-purple-500/20 bg-purple-500/10 p-4">
+    <p className="text-[10px] font-bold uppercase tracking-wider text-purple-300">
+      Your Preferred Slot
+    </p>
+    <p className="mt-2 text-sm font-semibold text-white">
+      {selectedDateLabel} · {selectedTime}
+    </p>
+    <p className="mt-1 text-xs text-gray-400">
+      Asia/Kolkata (GMT +5:30)
+    </p>
+  </div>
+
+  {/* Name and Email */}
+  <div className="mb-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
+    <div>
+      <label className="mb-2 block text-[10px] font-bold text-gray-400">
+        YOUR NAME *
+      </label>
+      <input
+        type="text"
+         required
+        placeholder="Full Name"
+        value={bookingData.name}
+        onChange={(e) =>
+          setBookingData({ ...bookingData, name: e.target.value })
+        }
+        className="w-full rounded-xl border border-white/10 bg-[#09070e] px-4 py-3 text-sm text-white outline-none placeholder:text-gray-500 focus:border-purple-500"
+      />
+    </div>
+
+    <div>
+      <label className="mb-2 block text-[10px] font-bold text-gray-400">
+        WORK EMAIL *
+      </label>
+      <input
+        type="email"
+         required
+        placeholder="Work Email"
+        value={bookingData.email}
+        onChange={(e) =>
+          setBookingData({ ...bookingData, email: e.target.value })
+        }
+        className="w-full rounded-xl border border-white/10 bg-[#09070e] px-4 py-3 text-sm text-white outline-none placeholder:text-gray-500 focus:border-purple-500"
+      />
+    </div>
+  </div>
+
+  {/* Company */}
+  <div className="mb-4">
+    <label className="mb-2 block text-[10px] font-bold text-gray-400">
+      COMPANY NAME *
+    </label>
+    <input
+      type="text"
+       required
+      placeholder="Company Name"
+      value={bookingData.company}
+      onChange={(e) =>
+        setBookingData({ ...bookingData, company: e.target.value })
+      }
+      className="w-full rounded-xl border border-white/10 bg-[#09070e] px-4 py-3 text-sm text-white outline-none placeholder:text-gray-500 focus:border-purple-500"
+    />
+  </div>
+
+  {/* Requirements */}
+  <div className="mb-5">
+    <label className="mb-2 block text-[10px] font-bold text-gray-400">
+      TELL US ABOUT YOUR REQUIREMENTS *
+    </label>
+    <textarea
+    required
+      placeholder="Tell us what you'd like to discuss..."
+      value={bookingData.discussion}
+      onChange={(e) =>
+        setBookingData({ ...bookingData, discussion: e.target.value })
+      }
+      rows={3}
+      className="w-full resize-none rounded-xl border border-white/10 bg-[#09070e] px-4 py-3 text-sm text-white outline-none placeholder:text-gray-500 focus:border-purple-500"
+    />
+  </div>
+<button
+  type="submit"
+  disabled={bookingLoading}
+  className="w-full rounded-xl bg-gradient-to-r from-[#800080] to-[#d946ef] px-5 py-3.5 text-sm font-bold text-white shadow-lg transition hover:opacity-90 disabled:cursor-not-allowed"
+>
+  {bookingLoading ? "Submitting..." : "Discuss Your Growth Goals ↗"}
+</button>
+  <p className="border-t border-white/10 pt-4 text-xs text-gray-400">
+    Your preferred slot will be reviewed and confirmed by our team.
+  </p>
+  {bookingStatus === "success" && (
+  <p className="text-sm text-green-400">
+    Your request has been received. Our team will review your preferred slot and confirm it by email.
+  </p>
+)}
+
+{bookingStatus === "error" && (
+  <p className="text-sm text-red-400">
+    Something went wrong. Please try again or email us at grow@all4ps.co.
+  </p>
+)}
+  </form>
+</div>
+
+  </div>
+)}
+
 
       {/* ================= TOAST NOTIFICATION CONTAINER ================= */}
       <AnimatePresence>
