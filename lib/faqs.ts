@@ -40,7 +40,7 @@ export const aboutFaqs: FAQItem[] = [
   },
   {
     q: "What types of companies does all4Ps work with?",
-    a: "We partner with B2B technology companies across SaaS, AI, Robotics, Industrial Automation, Manufacturing, and other innovation driven industries that require strategic marketing to scale.",
+    a: "We primarily work with robotics and industrial automation businesses, helping them communicate complex solutions and reach the right buying teams. We also support established manufacturing and engineering companies, and selectively partner with B2B SaaS, AI and technology businesses selling complex solutions to enterprise, manufacturing or industrial markets.",
   },
   {
     q: "What makes all4Ps a long term growth partner?",

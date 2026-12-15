@@ -51,18 +51,29 @@ export default function HeroSection({ scrollYProgress }: HeroSectionProps) {
           </motion.p>
 
           {/* Heading */}
-          <motion.h1
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.1 }}
-            className="text-3xl sm:text-4xl md:text-6xl lg:text-[72px] font-extrabold leading-[1.1] text-white tracking-tight mb-5 md:mb-8 font-display"
-          >
-            Strategy That Drives <br />
-            
-            <span className="bg-gradient-to-r from-brand-purple to-fuchsia-400 bg-clip-text text-transparent">
-              Sustainable Growth.
-            </span>
-          </motion.h1>
+          
+
+<motion.h1
+  initial={{ opacity: 0, y: 20 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.8, delay: 0.1 }}
+className="text-3xl sm:text-4xl md:text-6xl lg:text-[64px] font-extrabold leading-[1.2] text-white tracking-tight mb-5 md:mb-8 font-display"
+>
+  <span className="block">
+    A Boutique B2B Growth
+  </span>
+  <span className="block">
+    Marketing Partner for
+  </span>
+ <span className="block bg-gradient-to-r from-brand-purple to-fuchsia-400 bg-clip-text text-transparent pb-2">
+  Robotics, Industrial &
+</span>
+  <span className="block bg-gradient-to-r from-brand-purple to-fuchsia-400 bg-clip-text text-transparent pb-2">
+  Technology Businesses.
+</span>
+</motion.h1>
+
+
 
           {/* Subheading Description */}
           <motion.p
@@ -71,9 +82,7 @@ export default function HeroSection({ scrollYProgress }: HeroSectionProps) {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="text-gray-400 text-sm md:text-base lg:text-lg leading-relaxed max-w-3xl mb-8 md:mb-12 px-2"
           >
-            Helping SaaS, AI, robotics, and industrial businesses build
-            authority, generate demand, <br className="hidden md:inline" />
-            and accelerate business growth.
+           all4Ps helps established B2B companies clarify their market position, communicate complex solutions and build qualified demand through connected strategy and marketing execution.
           </motion.p>
 
           <motion.div
