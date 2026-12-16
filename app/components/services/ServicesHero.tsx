@@ -228,14 +228,18 @@ export default function ServicesHero({
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.1 }}
-            className="text-4xl md:text-6xl lg:text-[72px] font-extrabold leading-[1.1] text-white tracking-tight mb-5 max-w-4xl font-display"
+       className={`text-4xl sm:text-5xl md:text-6xl ${
+  isMainServicesPage ? "lg:text-[80px] max-w-6xl" : "lg:text-[64px] max-w-4xl"
+} font-extrabold leading-[1.1] text-white tracking-tight mb-6 font-display`}
           >
             {isMainServicesPage ? (
                <>
-    B2B Growth Marketing Services
+     Growth Marketing Services for
     <br />
     <span className="bg-gradient-to-r from-brand-purple to-fuchsia-400 bg-clip-text text-transparent">
-      That Turn Strategy Into Pipeline
+      Robotics, Industrial & Technology Businesses
+
+
     </span>
   </>
            
@@ -258,14 +262,12 @@ export default function ServicesHero({
           >
             {isMainServicesPage ? (
               <>
-                Strategy-led B2B growth services designed to turn clarity into
-                pipeline, revenue, <br className="hidden md:inline" />
-                and long-term scale.
+                We help established B2B companies turn complex expertise into clear positioning, stronger market authority and qualified demand through connected strategy and marketing execution.
               </>
             ) : (
               <>
-                {description.split(". ")[0]}.<br className="hidden md:inline" />{" "}
-                {description.split(". ").slice(1).join(". ")}
+                {description}
+                
               </>
             )}
           </motion.p>

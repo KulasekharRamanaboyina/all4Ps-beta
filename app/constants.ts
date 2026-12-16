@@ -27,14 +27,14 @@ export const SERVICES: Service[] = [
   // ROW 1: BUILD AUTHORITY
   {
     id: "brand-strategy",
-    title: "Brand Strategy",
-    heroHighlight: "That Drives Business Growth.",
+    title: "B2B Brand Strategy",
+    heroHighlight: "for Complex Industrial & Technology Businesses.",
     shortDescription:
       "Build a distinctive B2B brand strategy that defines your market position, strengthens differentiation, and aligns marketing with business goals",
     fullDescription:
-      "Develop a strategic brand foundation that positions your business for sustainable growth.",
+      "Build a brand foundation that makes complex B2B value clear.",
     intro:
-      "We help B2B technology, robotics and industrial businesses define a clear brand position, communicate their distinct value and build a consistent foundation for market growth",
+      "We help established robotics and industrial automation businesses define a differentiated market position, communicate technical value and build a consistent brand foundation. We also support specialist manufacturers and selected B2B technology firms with complex offers",
     titleCTA: { label: "Define Brand Strategy", link: "/contact" },
     features: [
       "Brand Positioning Strategy",

@@ -139,7 +139,7 @@ const FEATURE_DESCRIPTIONS: Record<string, string> = {
 
 const DETAILED_OVERVIEWS: Record<string, string> = {
   "brand-strategy":
-    "We assess your business, market, competitors and audience to clarify what makes your brand different. The work translates those insights into a clear brand position, core value proposition and strategic direction for consistent communication across key customer touchpoints.",
+    "We assess your business, market, competitors and buying groups to define your position, value proposition and brand direction. This gives robotics, automation and engineering businesses a consistent way to explain what they do, why it matters and how they differ.",
   "positioning-messaging":
     "We translate your positioning into a practical messaging system: a clear value proposition, core messaging pillars, brand voice and audience-specific messages for your website, campaigns, sales materials and key buyer touchpoints.",
   "thought-leadership":
