@@ -28,6 +28,8 @@ export const SERVICES: Service[] = [
   {
     id: "brand-strategy",
     title: "B2B Brand Strategy",
+      navLabel: "B2B Brand Strategy",
+      
     heroHighlight: "for Complex Industrial & Technology Businesses.",
     shortDescription:
       "Build a distinctive B2B brand strategy that defines your market position, strengthens differentiation, and aligns marketing with business goals",
@@ -59,14 +61,15 @@ export const SERVICES: Service[] = [
   },
   {
     id: "positioning-messaging",
-    title: "Positioning & Messaging",
-    heroHighlight: "That Builds Buyer Trust.",
+    title: "B2B Positioning & Messaging",
+      navLabel: "Positioning & Messaging",
+    heroHighlight: "for Complex Products",
     shortDescription:
       "Clarify your value proposition and turn complex B2B offerings into messaging that resonates with business and technical decision-makers",
     fullDescription:
-      "Craft clear messaging that helps B2B buyers understand, trust, and choose your brand.",
+      "Make complex products easier for buying teams to understand.",
     intro:
-      "We help B2B technology, robotics and industrial businesses define a distinct market position and explain complex solutions in language that resonates with technical, operational and commercial decision-makers",
+      "We help established robotics and industrial automation businesses clarify their market position and explain complex products to technical, operational and commercial buying groups. We also support specialist manufacturers and selected B2B technology firms with complex solutions",
     titleCTA: { label: "Clarify Positioning", link: "/contact" },
     features: [
       "Messaging Framework",
@@ -92,6 +95,7 @@ export const SERVICES: Service[] = [
   {
     id: "thought-leadership",
     title: "Thought Leadership",
+     navLabel:"Thought Leadership",
     heroHighlight: "That Builds Industry Trust.",
     shortDescription:
       "Build industry authority with executive insights, expert perspectives, and technical content that earns trust with B2B buyers",
@@ -125,6 +129,7 @@ export const SERVICES: Service[] = [
   {
     id: "content-marketing",
     title: "Content Marketing",
+    navLabel:"Thought Leadership",
     heroHighlight: "That Builds Trust & Demand.",
     shortDescription:
       "Educate B2B buyers with strategic blogs, case studies, and technical content that supports research and sales conversations",
@@ -160,6 +165,7 @@ export const SERVICES: Service[] = [
   {
     id: "demand-generation",
     title: "Demand Generation",
+    navLabel:"Thought Leadership",
     heroHighlight: "That Accelerates Business Growth.",
     shortDescription:
       "Create and capture demand through targeted B2B campaigns that attract relevant buyers and generate qualified pipeline opportunities",
@@ -193,6 +199,7 @@ outcomesHeadingMetrics: [
   {
     id: "abm",
     title: "Account-Based Marketing",
+    navLabel:"Thought Leadership",
     heroHighlight: "That Wins Enterprise Accounts.",
     shortDescription:
       "Engage high-value target accounts with personalized campaigns aligned to buying committees, account priorities, and sales goals",
@@ -226,6 +233,7 @@ outcomesHeadingMetrics: [
   {
     id: "campaign-execution",
     title: "Campaign Execution",
+    navLabel:"Thought Leadership",
     heroHighlight: "That Converts Prospects Into Opportunities.",
     shortDescription:
       "Plan, launch, and optimize multi-channel B2B campaigns across paid media, email, and other channels to convert buyer interest",
@@ -258,6 +266,7 @@ outcomesHeadingMetrics: [
   {
     id: "marketing-automation",
     title: "Marketing Automation",
+    navLabel:"Thought Leadership",
     heroHighlight: "That Generates Qualified Leads.",
     shortDescription:
       "Connect CRM and marketing workflows to nurture leads, streamline follow-ups, and support consistent buyer engagement",
@@ -292,6 +301,7 @@ outcomesHeadingMetrics: [
   {
     id: "seo-visibility",
     title: "SEO & Search Visibility",
+    navLabel:"Thought Leadership",
     heroHighlight: "That Drives Qualified Traffic.",
     shortDescription:
       "Improve organic search visibility with B2B keyword strategy, technical SEO, and content optimization that attracts relevant buyers",
@@ -324,6 +334,7 @@ outcomesHeadingMetrics: [
   {
     id: "website-optimisation",
     title: "Website Optimisation",
+    navLabel:"Thought Leadership",
     heroHighlight: "That Drives Business Growth.",
     shortDescription:
       "Improve website experience, landing pages, and conversion paths to turn relevant B2B traffic into enquiries and opportunities",
@@ -356,6 +367,7 @@ outcomesHeadingMetrics: [
   {
     id: "analytics-reporting",
     title: "Analytics & Reporting",
+    navLabel:"Thought Leadership",
     heroHighlight: "That Drives Smarter Growth Decisions.",
     shortDescription:
       "Track marketing performance, campaign attribution, and pipeline contribution through actionable dashboards and reporting",
@@ -388,6 +400,7 @@ outcomesHeadingMetrics: [
   {
     id: "gtm-execution",
     title: "GTM Execution",
+    navLabel:"Thought Leadership",
     heroHighlight: "That Drives Successful Product Launches.",
     shortDescription:
       "Bring products and solutions to market with coordinated positioning, launch campaigns, demand generation, and sales enablement",

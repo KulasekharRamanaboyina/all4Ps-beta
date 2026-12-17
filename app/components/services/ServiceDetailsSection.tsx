@@ -141,7 +141,7 @@ const DETAILED_OVERVIEWS: Record<string, string> = {
   "brand-strategy":
     "We assess your business, market, competitors and buying groups to define your position, value proposition and brand direction. This gives robotics, automation and engineering businesses a consistent way to explain what they do, why it matters and how they differ.",
   "positioning-messaging":
-    "We translate your positioning into a practical messaging system: a clear value proposition, core messaging pillars, brand voice and audience-specific messages for your website, campaigns, sales materials and key buyer touchpoints.",
+    "We turn product and market insight into a clear value proposition, messaging pillars and audience-specific language for technical, operational and commercial stakeholders. The framework can be applied across your website, campaigns, sales collateral and key buyer touchpoints.",
   "thought-leadership":
     "We create executive narratives, technical content, and industry visibility strategies that showcase your expertise. The result is stronger market authority, greater audience engagement, and increased trust among B2B decision-makers.",
   "content-marketing":

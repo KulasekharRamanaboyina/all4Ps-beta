@@ -144,7 +144,7 @@ const Navbar: React.FC = () => {
                             }`}
                           >
                             <span className="block font-bold text-xs">
-                              {service.title}
+                              {service.navLabel || service.title}
                             </span>
                           </Link>
                         );
