@@ -128,15 +128,15 @@ export const SERVICES: Service[] = [
   },
   {
     id: "content-marketing",
-    title: "Content Marketing",
-    navLabel:"Thought Leadership",
-    heroHighlight: "That Builds Trust & Demand.",
+    title: "B2B Content Marketing",
+    navLabel:"Content Marketing",
+    heroHighlight: "Technical & Industrial Buyers.",
     shortDescription:
       "Educate B2B buyers with strategic blogs, case studies, and technical content that supports research and sales conversations",
     fullDescription:
-      "Plan and create search-focused blog articles and website content using topic research, keyword mapping and search intent.",
+      "Create content that helps technical buyers move from research to consideration.",
     intro:
-      "We help B2B technology, robotics and industrial businesses create strategic content that educates buyers, simplifies complex solutions, builds trust and supports demand generation",
+      "We create content for robotics, industrial automation and engineering businesses that need to explain complex solutions, educate buying groups and support the sales journey. We also work with selected B2B SaaS and technology firms selling specialist solutions",
     titleCTA: { label: "Accelerate Content", link: "/contact" },
     features: [
       "B2B Content Marketing",

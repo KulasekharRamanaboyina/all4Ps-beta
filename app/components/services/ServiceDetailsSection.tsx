@@ -145,7 +145,7 @@ const DETAILED_OVERVIEWS: Record<string, string> = {
   "thought-leadership":
     "We shape executive narratives, technical perspectives and editorial themes around the questions buyers ask when evaluating complex solutions. Content is planned to build credibility with technical and commercial decision-makers and support informed sales conversations.",
   "content-marketing":
-    "We create B2B content that simplifies technical concepts, showcases your expertise, and enables sales conversations. From technical articles to sales enablement assets, every piece of content is designed to educate, engage, and convert the right audience.",
+    "We plan and create search-focused articles, technical explainers, case studies and sales enablement assets based on buyer questions, search intent and commercial priorities. Each asset has a clear role in educating relevant stakeholders and supporting sales conversations.",
   "demand-generation":
     "We combine demand generation, lead generation and account-based campaigns to reach high-value buyers, build pipeline and create qualified revenue opportunities. For robotics, automation and technology-led companies, we connect positioning, content, campaigns and buyer intent to turn market attention into measurable demand.",
   abm: "We combine ICP mapping, target account research, buying-group insights and personalised campaigns to engage the right decision-makers. Our ABM approach helps B2B technology, robotics and industrial companies connect with high-value accounts, strengthen relationships and create qualified pipeline opportunities.",
