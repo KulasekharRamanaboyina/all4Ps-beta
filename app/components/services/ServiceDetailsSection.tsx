@@ -148,7 +148,7 @@ const DETAILED_OVERVIEWS: Record<string, string> = {
     "We plan and create search-focused articles, technical explainers, case studies and sales enablement assets based on buyer questions, search intent and commercial priorities. Each asset has a clear role in educating relevant stakeholders and supporting sales conversations.",
   "demand-generation":
     "We combine ICP research, campaign planning, content, account-based activity and conversion paths to attract and engage relevant decision-makers. Channel mix and measurement are agreed around the target market, buying journey and sales process.",
-  abm: "We combine ICP mapping, target account research, buying-group insights and personalised campaigns to engage the right decision-makers. Our ABM approach helps B2B technology, robotics and industrial companies connect with high-value accounts, strengthen relationships and create qualified pipeline opportunities.",
+  abm: "We combine ICP criteria, account research, stakeholder mapping and tailored messaging to plan engagement across selected target accounts. Programmes are aligned with sales priorities, account readiness and agreed channels.",
   "campaign-execution":
     "We execute integrated campaigns across multiple channels, combining campaign management, lead nurture workflows, and performance optimization to engage prospects, improve conversions, and accelerate pipeline growth.",
   "marketing-automation":

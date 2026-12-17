@@ -198,15 +198,15 @@ outcomesHeadingMetrics: [
   },
   {
     id: "abm",
-    title: "Account-Based Marketing",
-    navLabel:"Thought Leadership",
-    heroHighlight: "That Wins Enterprise Accounts.",
+    title: "Account-Based Marketing for",
+    navLabel:"ABM",
+    heroHighlight: "Complex B2B Buying Groups",
     shortDescription:
       "Engage high-value target accounts with personalized campaigns aligned to buying committees, account priorities, and sales goals",
     fullDescription:
-      "Identify the accounts that matter most, understand their buying groups and create personalised engagement strategies that move high-value B2B relationships forward.We combine ICP mapping, account research, personalized content, demand generation and marketing automation to engage the right decision-makers. Our ABM approach helps B2B technology, robotics and automation companies reach target accounts, strengthen engagement and generate qualified pipeline.",
+      "Focus marketing on the accounts and buying groups that matter.",
     intro:
-      "We help B2B technology, robotics and industrial businesses identify high-value accounts, engage key decision-makers and build meaningful relationships through personalised marketing strategies",
+      "We help robotics, industrial automation and manufacturing businesses prioritise high-value accounts, map buying groups and coordinate relevant engagement across complex B2B sales cycles. We selectively support technology firms targeting defined enterprise accounts",
     titleCTA: { label: "Launch ABM Campaigns", link: "/contact" },
     features: [
       "Target Account Selection",
