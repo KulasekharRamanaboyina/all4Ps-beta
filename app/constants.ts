@@ -94,15 +94,15 @@ export const SERVICES: Service[] = [
   },
   {
     id: "thought-leadership",
-    title: "Thought Leadership",
+    title: "B2B Thought Leadership",
      navLabel:"Thought Leadership",
-    heroHighlight: "That Builds Industry Trust.",
+    heroHighlight: "for Robotics & Industrial Brands.",
     shortDescription:
       "Build industry authority with executive insights, expert perspectives, and technical content that earns trust with B2B buyers",
    fullDescription:
-  "Develop a strategic thought leadership foundation that builds industry authority and earns buyer trust.",
+  "Turn leadership expertise into buyer-relevant industry insight.",
    intro:
-  "We help B2B technology, robotics and industrial businesses turn their leadership expertise into compelling industry insights, build market authority and earn the trust of potential buyers through strategic thought leadership",
+  "We help leaders in robotics, industrial automation and engineering businesses turn subject-matter expertise into credible industry insights that educate buying teams and build market authority. We also support selected B2B technology firms with complex solutions",
       titleCTA: { label: "Build Authority", link: "/contact" },
     features: [
       "Executive Narrative Development",

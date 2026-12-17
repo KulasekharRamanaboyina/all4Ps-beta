@@ -143,7 +143,7 @@ const DETAILED_OVERVIEWS: Record<string, string> = {
   "positioning-messaging":
     "We turn product and market insight into a clear value proposition, messaging pillars and audience-specific language for technical, operational and commercial stakeholders. The framework can be applied across your website, campaigns, sales collateral and key buyer touchpoints.",
   "thought-leadership":
-    "We create executive narratives, technical content, and industry visibility strategies that showcase your expertise. The result is stronger market authority, greater audience engagement, and increased trust among B2B decision-makers.",
+    "We shape executive narratives, technical perspectives and editorial themes around the questions buyers ask when evaluating complex solutions. Content is planned to build credibility with technical and commercial decision-makers and support informed sales conversations.",
   "content-marketing":
     "We create B2B content that simplifies technical concepts, showcases your expertise, and enables sales conversations. From technical articles to sales enablement assets, every piece of content is designed to educate, engage, and convert the right audience.",
   "demand-generation":
