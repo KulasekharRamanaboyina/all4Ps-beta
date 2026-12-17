@@ -142,7 +142,7 @@ export const serviceFaqs: Record<string, FAQItem[]> = {
     },
     {
       q: "Can you create technical content for complex B2B industries?",
-      a: "Yes. We specialize in creating content for SaaS, AI, Robotics, Industrial Automation, Manufacturing, and other technology-driven industries by simplifying complex topics while maintaining technical accuracy.",
+      a: "We primarily create content for robotics and industrial automation businesses, and also support manufacturing and engineering companies. We selectively work with B2B SaaS, AI and technology firms selling complex solutions. Content formats can include technical articles, case studies, whitepapers, website copy and sales enablement assets.",
     },
     {
       q: "How do you develop a content strategy for our business?",

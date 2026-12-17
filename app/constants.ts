@@ -164,15 +164,15 @@ export const SERVICES: Service[] = [
   // ROW 2: GENERATE DEMAND
   {
     id: "demand-generation",
-    title: "Demand Generation",
-    navLabel:"Thought Leadership",
-    heroHighlight: "That Accelerates Business Growth.",
+    title: "B2B Demand Generation for",
+    navLabel:"Demand Generation",
+    heroHighlight: "Robotics & Industrial Businesses.",
     shortDescription:
       "Create and capture demand through targeted B2B campaigns that attract relevant buyers and generate qualified pipeline opportunities",
    fullDescription:
-  "Build a stronger demand pipeline by attracting the right buyers and creating meaningful sales opportunities.",
+  "Build demand with the right buyers, not just more leads.",
    intro:
-  "We help B2B technology, robotics and industrial companies reach the right buying teams through targeted campaigns, relevant content and coordinated demand programmes that create measurable sales opportunities",
+  "We help robotics and industrial automation companies reach relevant buying teams through targeted campaigns, useful content and coordinated demand programmes. For manufacturing and selected technology businesses, programmes are shaped around the audience, buying cycle and growth priority",
     titleCTA: { label: "Generate Inbound", link: "/contact" },
    features: [
   "ICP & Audience Strategy",
