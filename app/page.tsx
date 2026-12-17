@@ -111,7 +111,7 @@ export default function Page() {
           positioning, demand generation and sales enablement systems that
           produce measurable revenue growth.
         </p> */}
-              <p className="mt-5 max-w-lg text-sm sm:text-sm md:text-base leading-6 md:leading-7 text-gray-300">We help established B2B companies turn complex expertise into clear positioning, stronger market authority and qualified demand through strategy-led marketing.  We help established B2B companies in robotics, industrial automation and technology strengthen their market positioning, generate qualified demand and support sustainable business growth through strategic marketing.
+              <p className="mt-5 max-w-lg text-sm sm:text-sm md:text-base leading-6 md:leading-7 text-gray-300">We help B2B companies in robotics, industrial automation and technology turn complex offerings into clear market positioning, stronger brand authority and qualified demand through strategy-led marketing.
               </p>
 
               {/* CTA Buttons */}
