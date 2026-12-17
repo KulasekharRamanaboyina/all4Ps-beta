@@ -172,7 +172,7 @@ const Navbar: React.FC = () => {
                             }`}
                           >
                             <span className="block font-bold text-xs">
-                              {service.title}
+                              {service.navLabel || service.title}
                             </span>
                           </Link>
                         );
@@ -448,7 +448,7 @@ const Navbar: React.FC = () => {
                                 }
                                 className="block w-full text-left text-sm text-gray-300 hover:text-brand-purple transition-colors py-1"
                               >
-                                {service.title}
+                               {service.navLabel || service.title}
                               </button>
                             ))}
                           </div>

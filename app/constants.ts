@@ -199,7 +199,7 @@ outcomesHeadingMetrics: [
   {
     id: "abm",
     title: "Account-Based Marketing for",
-    navLabel:"ABM",
+    navLabel:"Account-Based Marketing",
     heroHighlight: "Complex B2B Buying Groups",
     shortDescription:
       "Engage high-value target accounts with personalized campaigns aligned to buying committees, account priorities, and sales goals",
@@ -232,15 +232,15 @@ outcomesHeadingMetrics: [
   },
   {
     id: "campaign-execution",
-    title: "Campaign Execution",
-    navLabel:"Thought Leadership",
-    heroHighlight: "That Converts Prospects Into Opportunities.",
+    title: "B2B Campaign Execution for",
+    navLabel:"Campaign Execution",
+    heroHighlight: "Complex Buying Journeys",
     shortDescription:
       "Plan, launch, and optimize multi-channel B2B campaigns across paid media, email, and other channels to convert buyer interest",
     fullDescription:
-      "Deliver multi-channel campaigns that convert prospects into qualified opportunities.",
+      "Turn campaign strategy into coordinated market activity.",
     intro:
-      "Deliver multi-channel campaigns that engage prospects, nurture buyer journeys, and convert interest into qualified business opportunities",
+      "We plan and coordinate campaigns that help robotics, industrial automation and manufacturing businesses reach relevant buyers, explain technical value and support consideration across longer B2B sales cycles",
     titleCTA: { label: "Run Campaigns", link: "/contact" },
     features: [
       "Campaign Management",

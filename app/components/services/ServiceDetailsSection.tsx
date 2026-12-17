@@ -150,7 +150,7 @@ const DETAILED_OVERVIEWS: Record<string, string> = {
     "We combine ICP research, campaign planning, content, account-based activity and conversion paths to attract and engage relevant decision-makers. Channel mix and measurement are agreed around the target market, buying journey and sales process.",
   abm: "We combine ICP criteria, account research, stakeholder mapping and tailored messaging to plan engagement across selected target accounts. Programmes are aligned with sales priorities, account readiness and agreed channels.",
   "campaign-execution":
-    "We execute integrated campaigns across multiple channels, combining campaign management, lead nurture workflows, and performance optimization to engage prospects, improve conversions, and accelerate pipeline growth.",
+    "We manage agreed campaign activities across selected channels, coordinating messaging, content, landing pages and follow-up workflows. Each programme is tied to a defined audience, business objective and measurement plan.",
   "marketing-automation":
     "We build automated lead nurturing workflows, integrate your CRM, and streamline marketing processes to improve lead quality, increase operational efficiency, and help your team focus on high-value opportunities.",
   "seo-visibility":

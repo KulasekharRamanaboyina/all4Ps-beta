@@ -240,7 +240,7 @@ export const serviceFaqs: Record<string, FAQItem[]> = {
     },
     {
       q: "How should robotics companies define their ICP?",
-      a: "Define an ICP by industry, company size, operational needs, automation challenges, budget, and integration requirements. Validate the criteria against successful customers and opportunities.",
+      a: "For robotics and industrial automation businesses, define the ICP by application, operating environment, company profile, integration needs, buying roles and commercial fit. Validate those criteria against customer evidence and sales opportunities. For specialist manufacturers, include product complexity and the buying team involved.",
     },
     {
       q: "Which marketing channels do you use for campaign execution?",
