@@ -678,7 +678,7 @@ export default async function ServiceDetail({ params }: PageProps) {
   const breadcrumbs = [
     { label: "Home", link: "/" },
     { label: "Services", link: "/services" },
-    { label: service.title },
+    { label: service.navLabel},
   ];
 
   return (
