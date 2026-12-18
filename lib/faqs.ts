@@ -410,7 +410,7 @@ export const serviceFaqs: Record<string, FAQItem[]> = {
     },
     {
       q: "Can you support new product launches?",
-      a: "Yes. We help plan and execute product launches by coordinating messaging, launch campaigns, buyer collateral, and market activation to maximize early traction.",
+      a: "Yes. We help robotics and industrial automation businesses translate complex products into clear positioning, identify priority markets and buying groups, develop launch messaging and coordinate agreed marketing programmes that support commercial growth.",
     },
     {
       q: "How do you identify the right target market?",

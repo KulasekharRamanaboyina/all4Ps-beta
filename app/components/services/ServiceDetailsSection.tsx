@@ -152,15 +152,15 @@ const DETAILED_OVERVIEWS: Record<string, string> = {
   "campaign-execution":
     "We manage agreed campaign activities across selected channels, coordinating messaging, content, landing pages and follow-up workflows. Each programme is tied to a defined audience, business objective and measurement plan.",
   "marketing-automation":
-    "We build automated lead nurturing workflows, integrate your CRM, and streamline marketing processes to improve lead quality, increase operational efficiency, and help your team focus on high-value opportunities.",
+    "We review your existing CRM, tools and lead journey, then configure agreed automations for lead capture, segmentation, nurturing and follow-up. Work is scoped around your current systems, data quality and team processes.",
   "seo-visibility":
-    "We build SEO strategies that improve your website's technical performance, strengthen search visibility, and attract qualified B2B buyers. From technical SEO to content strategy, every optimization is designed to support long-term organic growth.",
+    "We combine technical SEO, keyword research, content planning and on-page optimisation around the language buyers use to evaluate complex products and services. Priorities are based on search opportunity, technical feasibility and commercial relevance. Rankings and traffic outcomes are not guaranteed",
   "website-optimisation":
-    "We improve website performance, optimize landing pages, and enhance user experience to create a faster, more engaging website that converts visitors into qualified business opportunities.",
+    "We review site structure, content clarity, user journeys, performance and conversion paths, then prioritise improvements that help relevant buyers understand the offer, assess credibility and enquire. Work can focus on targeted improvements without requiring a full rebuild.",
   "analytics-reporting":
-    "We build custom dashboards, configure GA4 attribution, and deliver pipeline reporting that helps you measure ROI, identify growth opportunities, and make informed marketing decisions.",
+    "We configure relevant tracking, reporting and dashboards around agreed KPIs, data sources and attribution boundaries. This helps teams understand performance trends and identify practical optimisation opportunities without overstating revenue attribution.",
   "gtm-execution":
-    "We coordinate and execute product launches and market expansion playbooks. From defining pricing packages and buyer collateral to managing beta cycles and training sales teams, we help align your product value with sales talk tracks and create the conditions for stronger market traction.",
+    "We align product value, target buyers, messaging, priority channels and launch activities in a practical go-to-market plan. Execution is scoped to the agreed market, channels, sales inputs and launch milestones. Include pricing, beta-programme or sales-training support only when those activities are explicitly agreed in the scope.",
 };
 
 const FEATURE_ICONS: Record<string, any> = {

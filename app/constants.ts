@@ -265,15 +265,15 @@ outcomesHeadingMetrics: [
   },
   {
     id: "marketing-automation",
-    title: "Marketing Automation",
-    navLabel:"Thought Leadership",
-    heroHighlight: "That Generates Qualified Leads.",
+    title: "B2B Marketing Automation for",
+    navLabel:"Marketing Automation",
+    heroHighlight: "Lead Nurturing & Follow Up",
     shortDescription:
       "Connect CRM and marketing workflows to nurture leads, streamline follow-ups, and support consistent buyer engagement",
     fullDescription:
-      "Create automated marketing workflows that generate qualified leads and improve efficiency.",
+      "Connect marketing workflows to support consistent buyer engagement.",
     intro:
-      "Create automated marketing workflows that generate qualified leads, improve operational efficiency, and accelerate business growth.",
+      "We help B2B businesses with considered buying journeys connect CRM and marketing workflows, manage lead follow-up and deliver relevant communications to prospective buyers",
     titleCTA: { label: "Optimize Automation", link: "/contact" },
     features: [
       "Marketing Automation Services",
@@ -300,15 +300,15 @@ outcomesHeadingMetrics: [
   // ROW 3: ACCELERATE GROWTH
   {
     id: "seo-visibility",
-    title: "SEO & Search Visibility",
-    navLabel:"Thought Leadership",
-    heroHighlight: "That Drives Qualified Traffic.",
+    title: "B2B SEO & Search Visibility for",
+    navLabel:"SEO & Search Visibility",
+    heroHighlight: "Technical Markets.",
     shortDescription:
       "Improve organic search visibility with B2B keyword strategy, technical SEO, and content optimization that attracts relevant buyers",
     fullDescription:
-      "Increase search visibility with strategic B2B SEO and Technical SEO.",
+      "Help relevant B2B buyers find your solutions through search.",
     intro:
-      "Improve rankings and attract qualified traffic with data-driven SEO strategies designed to increase visibility and generate business opportunities",
+      "We help robotics, industrial automation and engineering businesses become easier to find when technical and commercial buyers research solutions, suppliers and applications. We also support selected B2B technology firms with complex offers",
     titleCTA: { label: "Optimize SEO", link: "/contact" },
     features: [
       "B2B SEO Strategy",
@@ -333,15 +333,15 @@ outcomesHeadingMetrics: [
   },
   {
     id: "website-optimisation",
-    title: "Website Optimisation",
-    navLabel:"Thought Leadership",
-    heroHighlight: "That Drives Business Growth.",
+    title: "B2B Website Optimisation for",
+    navLabel:"Website Optimisation",
+    heroHighlight: "Complex Products & Buying Teams.",
     shortDescription:
       "Improve website experience, landing pages, and conversion paths to turn relevant B2B traffic into enquiries and opportunities",
     fullDescription:
-      "Transform your website into a high-converting platform for sustainable business growth.",
+      "Make your website clearer, faster and easier for buyers to act on.",
     intro:
-      "Transform your website into a high-converting platform that attracts qualified visitors, improves user experience, and supports sustainable business growth",
+      "We improve websites for robotics, industrial automation and manufacturing businesses so visitors can understand complex solutions, evaluate credibility and take a clear next step. We also support selected B2B technology firms",
     titleCTA: { label: "Optimize Website", link: "/contact" },
     features: [
       "Website Performance Optimization",
@@ -366,15 +366,15 @@ outcomesHeadingMetrics: [
   },
   {
     id: "analytics-reporting",
-    title: "Analytics & Reporting",
-    navLabel:"Thought Leadership",
-    heroHighlight: "That Drives Smarter Growth Decisions.",
+    title: "B2B Marketing Analytics & Reporting for",
+    navLabel:"Analytics & Reporting",
+    heroHighlight: "Growth Decisions.",
     shortDescription:
       "Track marketing performance, campaign attribution, and pipeline contribution through actionable dashboards and reporting",
     fullDescription:
-      "Measure marketing performance with actionable insights that drive smarter growth decisions.",
+      "Connect marketing activity to the measures that matter.",
     intro:
-      "Measure marketing performance with actionable insights, custom dashboards, and ROI reporting that support data-driven business growth",
+      "We help B2B marketing teams measure channel performance, lead quality and agreed pipeline indicators so they can make better decisions about marketing investment and priorities",
     titleCTA: { label: "Configure Analytics", link: "/contact" },
     features: [
       "GA4 & Attribution Setup",
@@ -399,15 +399,15 @@ outcomesHeadingMetrics: [
   },
   {
     id: "gtm-execution",
-    title: "GTM Execution",
-    navLabel:"Thought Leadership",
-    heroHighlight: "That Drives Successful Product Launches.",
+    title: "B2B Go-to-Market Execution for",
+    navLabel:"GTM Execution",
+    heroHighlight: "Robotics & Industrial Products.",
     shortDescription:
       "Bring products and solutions to market with coordinated positioning, launch campaigns, demand generation, and sales enablement",
     fullDescription:
-      "We execute go-to-market strategies that connect positioning, messaging, demand generation and sales activation to help B2B technology, robotics and automation companies enter markets and accelerate growth.",
+      "Bring market strategy into coordinated launch execution.",
     intro:
-      "Execute go-to-market strategies that help B2B technology, robotics and automation companies reach the right markets, generate demand, and accelerate product adoption",
+      "We help robotics, industrial automation and engineering businesses coordinate positioning, launch messaging and marketing activity when introducing products, entering markets or expanding into new segments. We selectively support technology firms with complex B2B offers",
     titleCTA: { label: "Run GTM", link: "/contact" },
     features: [
       "Go-to-Market Strategy",

@@ -200,8 +200,8 @@ const Navbar: React.FC = () => {
                             }`}
                           >
                             <span className="block font-bold text-xs">
-                              {service.title}
-                            </span>
+  {service.navLabel || service.title}
+</span>
                           </Link>
                         );
                       })}
@@ -453,6 +453,7 @@ const Navbar: React.FC = () => {
                             ))}
                           </div>
                         </div>
+
 
                         {/* Accelerate Growth */}
                         <div>

@@ -223,35 +223,41 @@ export default function ServicesHero({
             {isMainServicesPage ? "all4Ps Services" : "Services"}
           </motion.p>
 
-          {/* Heading */}
-          <motion.h1
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.1 }}
-       className={`text-4xl sm:text-5xl md:text-6xl ${
-  isMainServicesPage ? "lg:text-[80px] max-w-6xl" : "lg:text-[64px] max-w-4xl"
-} font-extrabold leading-[1.1] text-white tracking-tight mb-6 font-display`}
-          >
-            {isMainServicesPage ? (
-               <>
-     Growth Marketing Services for
-    <br />
-    <span className="bg-gradient-to-r from-brand-purple to-fuchsia-400 bg-clip-text text-transparent">
-      Robotics, Industrial & Technology Businesses
+        
+
+{/* Heading */}
+<motion.h1
+  initial={{ opacity: 0, y: 20 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.8, delay: 0.1 }}
+  className={`text-4xl sm:text-5xl md:text-6xl ${
+    isMainServicesPage
+      ? "lg:text-[80px] max-w-6xl"
+      : "lg:text-[56px] max-w-6xl"
+  } font-extrabold leading-[1.3] text-white tracking-tight mb-6 font-display w-full mx-auto`}
+>
+  {isMainServicesPage ? (
+    <>
+      Growth Marketing Services for
+      <br />
+      <span className="bg-gradient-to-r from-brand-purple to-fuchsia-400 bg-clip-text text-transparent">
+        Robotics, Industrial & Technology Businesses
+      </span>
+    </>
+  ) : (
+    <>
+      <span className="block">
+        {title}
+      </span>
+
+      <span className="block mt-2 pt-1 pb-3 leading-[1.3] whitespace-normal break-words bg-gradient-to-r from-brand-purple to-fuchsia-400 bg-clip-text text-transparent">
+        {heroHighlight}
+      </span>
+    </>
+  )}
+</motion.h1>
 
 
-    </span>
-  </>
-           
-            ) : (
-              <>
-                {title}{" "}
-                <span className="bg-gradient-to-r from-brand-purple to-fuchsia-400 bg-clip-text text-transparent">
-                  {heroHighlight}
-                </span>
-              </>
-            )}
-          </motion.h1>
 
           {/* Description */}
           <motion.p
