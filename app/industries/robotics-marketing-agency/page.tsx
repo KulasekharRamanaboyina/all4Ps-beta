@@ -185,7 +185,7 @@ export default function RoboticsMarketingAgencyPage() {
           {/* Description */}
 
           <p className="mx-auto mt-7 max-w-2xl text-sm leading-7 text-gray-400 sm:text-base md:text-lg">
-            all4Ps helps robotics and industrial automation companies clarify their positioning, reach the right B2B buyers, and generate qualified demand through content marketing, SEO, go-to-market strategy, and account-based marketing.
+          all4Ps helps B2B robotics, industrial automation and robotics technology companies strengthen their market positioning, reach relevant decision-makers and generate qualified demand. Through robotics-focused marketing strategy, SEO, technical content, demand generation and account-based marketing, we connect complex technology with clear business value.
           </p>
 
           {/* CTA */}
@@ -284,6 +284,146 @@ export default function RoboticsMarketingAgencyPage() {
           </div>
         </div>
       </section>
+
+      
+
+{/* =====================================================
+    SECTION 3 — B2B ROBOTICS MARKETING
+===================================================== */}
+
+<section className="relative px-6 py-16 md:py-20 lg:px-12">
+  <div className="mx-auto max-w-6xl">
+    <div className="mx-auto max-w-4xl text-center">
+
+      <h2 className="mb-8 text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl md:text-5xl">
+        B2B Robotics Marketing That Connects{" "}
+        <span className="bg-gradient-to-r from-[#800080] to-fuchsia-400 bg-clip-text text-transparent">
+          Technology with Business Value
+        </span>
+      </h2>
+
+      <div className="space-y-5 text-base leading-relaxed text-gray-400 md:text-lg">
+        <p>
+          Marketing robotics solutions requires a clear understanding of
+          technical capabilities, business applications and B2B buying
+          behaviour.
+        </p>
+
+        <p>
+          Our approach connects robotics product positioning, technical
+          communication, industry-focused content and targeted campaigns
+          to help companies reach engineering, operations and business
+          decision-makers.
+        </p>
+
+        <p>
+          From communicating product differentiation to building demand
+          among relevant accounts, we help robotics companies create
+          marketing that supports their business growth.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+{/* =====================================================
+    INDUSTRIAL AUTOMATION MARKETING SECTION
+===================================================== */}
+
+<section className="relative px-6 py-16 md:py-20 lg:px-12">
+  <div className="mx-auto max-w-6xl">
+    <div className="mx-auto max-w-4xl text-center">
+
+      <h2 className="mb-8 text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl md:text-5xl">
+        Industrial Automation{" "}
+        <span className="bg-gradient-to-r from-[#800080] to-fuchsia-400 bg-clip-text text-transparent">
+          Marketing
+        </span>
+      </h2>
+
+      <div className="space-y-5 text-base leading-relaxed text-gray-400 md:text-lg">
+        <p>
+          Industrial automation buyers need to understand how a solution
+          fits into their operations and addresses specific production
+          or process challenges.
+        </p>
+
+        <p>
+          We help industrial automation companies communicate their
+          capabilities through application-focused messaging, technical
+          content, search visibility and targeted B2B campaigns.
+        </p>
+
+        <p>
+          The focus is on connecting automation technology with
+          operational requirements and business priorities.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+{/* =====================================================
+    ROBOTICS PRODUCT LAUNCH MARKETING SECTION
+===================================================== */}
+
+<section className="relative px-6 py-16 md:py-20 lg:px-12">
+  <div className="mx-auto max-w-6xl">
+    <div className="mx-auto max-w-4xl text-center">
+
+      <h2 className="mb-8 text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl md:text-5xl">
+        Robotics Product Launch{" "}
+        <span className="bg-gradient-to-r from-[#800080] to-fuchsia-400 bg-clip-text text-transparent">
+          Marketing
+        </span>
+      </h2>
+
+      <p className="mb-8 text-base leading-relaxed text-gray-400 md:text-lg">
+        Launching a robotics product requires more than announcing its
+        technical features. Buyers need to understand its applications,
+        differentiation and relevance to their operations.
+      </p>
+
+      <div className="text-left rounded-2xl border border-brand-purple/20 bg-[#0a0a0f]/40 p-6 md:p-8">
+
+        <h3 className="mb-6 text-lg md:text-xl font-semibold text-white">
+          Our robotics product launch marketing approach includes:
+        </h3>
+
+        <ul className="space-y-4 text-sm md:text-base leading-relaxed text-gray-300">
+          <li className="flex gap-3">
+            <span className="text-brand-purple">✦</span>
+            Product positioning and value proposition development.
+          </li>
+
+          <li className="flex gap-3">
+            <span className="text-brand-purple">✦</span>
+            Target market and buyer identification.
+          </li>
+
+          <li className="flex gap-3">
+            <span className="text-brand-purple">✦</span>
+            Product-focused website and content messaging.
+          </li>
+
+          <li className="flex gap-3">
+            <span className="text-brand-purple">✦</span>
+            Launch campaigns across relevant digital channels.
+          </li>
+
+          <li className="flex gap-3">
+            <span className="text-brand-purple">✦</span>
+            Demand generation and sales enablement content.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+</section>
+
 
       {/* =====================================================
           SECTION 3 — WHERE WE HELP
@@ -399,7 +539,7 @@ export default function RoboticsMarketingAgencyPage() {
     {
       title: "Demand Generation",
       description:
-        "Create targeted campaigns that reach robotics and automation buyers, generate relevant enquiries and support progression from initial interest to sales opportunities.",
+        "Build demand for robotics and industrial automation solutions through targeted campaigns, technical content, SEO and relevant digital channels. We help connect marketing activity with target accounts, qualified enquiries and sales opportunities throughout the B2B buying journey.",
       href: "/services/demand-generation",
     },
     {

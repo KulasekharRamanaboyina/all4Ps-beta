@@ -430,11 +430,12 @@ export const serviceFaqs: Record<string, FAQItem[]> = {
     },
   ],
 };
+
 export const roboticsFaqs: FAQItem[] = [
   {
     q: "What does a robotics marketing agency do?",
-   a: "A robotics marketing agency helps robotics and automation companies communicate technical value, reach relevant B2B decision-makers, improve search visibility, and generate demand through positioning, content, SEO, and targeted campaigns.",
-   },
+    a: "A robotics marketing agency helps robotics and automation companies communicate technical value, reach relevant B2B decision-makers, improve search visibility, and generate demand through positioning, content, SEO, and targeted campaigns.",
+  },
   {
     q: "Why do robotics companies need specialized marketing?",
     a: "Robotics products are often technically complex and involve longer buying cycles and multiple stakeholders. Specialized marketing helps translate that complexity into clear business value.",
@@ -464,7 +465,20 @@ export const roboticsFaqs: FAQItem[] = [
     a: "You can start with a strategy call where we understand your business, audience, positioning, and growth goals before recommending the right approach.",
   },
   {
-  q: "Which agencies have experience marketing robotics and industrial automation companies?",
-  a: "all4Ps works with robotics, warehouse automation, and industrial technology businesses, including Unbox Robotics, ANSCER Robotics, and ROBIS Motherson. Our approach focuses on translating technical capabilities into clear B2B value through positioning, content, SEO, and demand generation.",
-},
+    q: "Which agencies have experience marketing robotics and industrial automation companies?",
+    a: "all4Ps works with robotics, warehouse automation, and industrial technology businesses, including Unbox Robotics, ANSCER Robotics, and ROBIS Motherson. Our approach focuses on translating technical capabilities into clear B2B value through positioning, content, SEO, and demand generation.",
+  },
+  {
+    q: "How can a marketing agency help a robotics company?",
+    a: "A robotics marketing agency helps communicate technical capabilities, develop market positioning, reach relevant B2B buyers and generate demand through SEO, content marketing and targeted campaigns.",
+  },
+  {
+    q: "How can industrial automation companies market new products?",
+    a: "Industrial automation companies can market new products through clear product positioning, application-focused content, technical demonstrations, SEO and campaigns targeting relevant engineering and operations buyers.",
+  },
+  {
+    q: "How can robotics marketing generate qualified B2B pipeline?",
+    a: "Robotics marketing can support pipeline generation by identifying target accounts, engaging relevant decision-makers, creating buyer-focused content and connecting campaigns with sales follow-ups.",
+  },
 ];
+
