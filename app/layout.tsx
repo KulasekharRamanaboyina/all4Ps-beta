@@ -64,30 +64,36 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+    const isProduction = process.env.NODE_ENV === "production";
   return (
     <html lang="en" className={`${inter.variable} ${manrope.variable}`}>
       <body className="font-sans relative bg-[#05030A] text-white overflow-x-hidden">
-        <Script id="gtm" strategy="afterInteractive">
-          {`
-(function(w,d,s,l,i){w[l]=w[l]||[];
-w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});
-var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
-j.async=true;
-j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
-f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-MQ34XNL7');
-`}
-        </Script>
-        <noscript>
-          <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-MQ34XNL7"
-            height="0"
-            width="0"
-            style={{ display: "none", visibility: "hidden" }}
-          />
-        </noscript>
+       {isProduction && (
+  <>
+    <Script id="gtm" strategy="afterInteractive">
+      {`
+        (function(w,d,s,l,i){w[l]=w[l]||[];
+        w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});
+        var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+        j.async=true;
+        j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+        f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-MQ34XNL7');
+      `}
+    </Script>
+
+    <noscript>
+      <iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-MQ34XNL7"
+        height="0"
+        width="0"
+        style={{ display: "none", visibility: "hidden" }}
+      />
+    </noscript>
+  </>
+)}
         <ParticleBackground />
         <noscript>
           <img
@@ -99,19 +105,23 @@ f.parentNode.insertBefore(j,f);
           />
         </noscript>
         {/* ================= Google Analytics ================= */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-WF2VTZ5Z21"
-          strategy="afterInteractive"
-        />
+      {isProduction && (
+  <>
+    <Script
+      src="https://www.googletagmanager.com/gtag/js?id=G-WF2VTZ5Z21"
+      strategy="afterInteractive"
+    />
 
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-WF2VTZ5Z21');
-  `}
-        </Script>
+    <Script id="google-analytics" strategy="afterInteractive">
+      {`
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-WF2VTZ5Z21');
+      `}
+    </Script>
+  </>
+)}
         {/* ================= Meta Pixel ================= */}
         <Script id="meta-pixel" strategy="afterInteractive">
           {`
